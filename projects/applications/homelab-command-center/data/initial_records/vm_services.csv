@@ -1,0 +1,8 @@
+vm_id,service_id,port_number,transport_protocol,service_status
+1,1,53,UDP,Running
+1,2,389,TCP,Running
+2,3,3389,TCP,Running
+3,4,22,TCP,Stopped
+4,6,3000,TCP,Running
+4,1,53,UDP,Running
+4,4,22,TCP,Running

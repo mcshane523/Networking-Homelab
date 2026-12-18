@@ -1,0 +1,7 @@
+service_id,service_name,description
+1,DNS,Name resolution
+2,LDAP,Directory access
+3,RDP,Remote desktop
+4,SSH,Remote shell
+5,HTTPS Admin,Web administration
+6,Metrics Dashboard,Monitoring interface

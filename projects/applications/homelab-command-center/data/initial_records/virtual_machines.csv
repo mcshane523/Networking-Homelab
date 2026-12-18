@@ -1,0 +1,5 @@
+vm_id,vm_name,host_id,os_id,vlan_id,ip_address,virtual_cpus,memory_gb,disk_gb,server_role,vm_status
+1,DEMO-DC,1,3,1,192.0.2.50,4,8,100,Active Directory and DNS,Running
+2,DEMO-CLIENT,1,4,1,192.0.2.60,2,6,80,Domain-joined test client,Running
+3,DEMO-LINUX,2,5,1,192.0.2.70,2,4,60,Linux administration,Stopped
+4,DEMO-MONITOR,2,5,2,198.51.100.10,2,4,50,Monitoring test server,Running

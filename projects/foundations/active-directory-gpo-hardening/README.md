@@ -1,0 +1,36 @@
+# Active Directory · Group Policy security baseline
+
+> Personal homelab case study · GPO application and client firewall settings verified
+
+## Objective
+Use a dedicated workstation OU and linked GPO to establish a centrally managed Windows security baseline.
+
+| Control | Configured setting |
+|---|---|
+| Defender Firewall | Enabled for Domain, Private and Public |
+| Network defaults | Inbound block / outbound allow |
+| Logging | Allowed and dropped traffic; 16,384 KB limit |
+| Account hardening | Guest disabled; anonymous SAM/share enumeration blocked |
+| SMB | Client and server signing enabled |
+| Session control | Inactivity limit of 900 seconds |
+| Advanced audit policy | Logons, account lockout, process creation, policy changes, integrity and user management |
+
+## Verification
+Built a Windows 11 Pro VM, joined it to the domain and placed it in the target OU. Used `gpupdate`, `gpresult`, `Get-NetFirewallProfile` and `Get-NetConnectionProfile` to verify application and network profile.
+
+```powershell
+gpresult /r
+Get-NetFirewallProfile | Select-Object Name, Enabled, DefaultInboundAction, DefaultOutboundAction, LogAllowed, LogBlocked
+Get-NetConnectionProfile
+```
+
+## Scope
+This is an isolated workstation baseline; no claim of full CIS benchmark compliance, endpoint detection coverage or complete audit-event collection. Test GPO changes in a nonproduction OU before wider rollout.
+
+## Selected evidence
+
+![17 gpresult](evidence/17_gpresult.png)
+
+![18 firewall validation](evidence/18_firewall_validation.jpg)
+
+[Return to portfolio](../../../README.md)

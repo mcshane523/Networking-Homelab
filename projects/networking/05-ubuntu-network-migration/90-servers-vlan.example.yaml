@@ -1,0 +1,17 @@
+# Documentation-only example; not the live configuration.
+network:
+  version: 2
+  ethernets:
+    ens19:
+      dhcp4: false
+      addresses:
+        - 198.51.100.21/24
+      routes:
+        - to: default
+          via: 198.51.100.1
+          metric: 50
+      nameservers:
+        addresses:
+          - 198.51.100.1
+        search:
+          - "~."

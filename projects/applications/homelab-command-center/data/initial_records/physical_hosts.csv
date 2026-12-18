@@ -1,0 +1,4 @@
+host_id,hostname,device_type,management_ip,os_id,vlan_id,primary_role,operational_status
+1,demo-pve-a,Mini PC,192.0.2.10,1,1,Virtualization host,Online
+2,demo-pve-b,Mini PC,192.0.2.11,1,1,Virtualization host,Online
+3,demo-firewall,Firewall appliance,192.0.2.1,2,1,Gateway and firewall,Online

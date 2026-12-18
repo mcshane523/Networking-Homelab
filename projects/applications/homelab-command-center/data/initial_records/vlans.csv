@@ -1,0 +1,3 @@
+vlan_id,vlan_number,vlan_name,subnet_cidr,default_gateway
+1,1,Primary HomeLab LAN,192.0.2.0/24,192.0.2.1
+2,20,Isolated Test VLAN,198.51.100.0/24,198.51.100.1

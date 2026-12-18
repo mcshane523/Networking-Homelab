@@ -1,0 +1,23 @@
+# Remote workload connectivity & NAT
+
+> Personal homelab case study · Remote connection reported successful
+
+## Objective
+Establish narrowly scoped external access to an authorized dedicated workload without exposing SSH, RDP or hypervisor administration.
+
+## Investigation
+- Diagnosed connectivity at the NIC, routing and NAT layers; compared the edge WAN lease with the external address.
+- Confirmed the application was listening on the expected UDP sockets.
+- Corrected the edge configuration and associated filter rule for the application-specific UDP range.
+- Kept password authentication and disabled public server listing; a remote direct-connect test succeeded according to the operator.
+
+## Security boundary
+Historical incident: the November edge baseline had no port forwards. This December workload subsequently introduced a specific UDP forwarding experiment. The actual address, rule values tied to the active endpoint and credentials are not published. Private listing is not authentication; restrict remote sources where practical and keep management interfaces private. A password-protected public UDP listener is not equivalent to VPN-only access.
+
+No external scanner or continuous availability measurement is claimed.
+
+## Selected evidence
+
+![04 valheim udp sockets listening](evidence/04_valheim_udp_sockets_listening.png)
+
+[Return to portfolio](../../../README.md)

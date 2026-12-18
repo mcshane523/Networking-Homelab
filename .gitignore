@@ -1,0 +1,23 @@
+# Secrets and operational artifacts
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.pcap
+*.pcapng
+config.xml
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+private/
+raw/
+*.zip

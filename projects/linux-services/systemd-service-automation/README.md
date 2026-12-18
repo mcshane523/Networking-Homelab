@@ -1,0 +1,29 @@
+# Linux service management & automation
+
+> Personal homelab case study · Service active; maintenance timers reported registered
+
+## Objective
+Move workload administration from a foreground terminal to a managed background service with repeatable operations.
+
+## Implemented workflow
+- Dedicated service account and controlled working directory.
+- `systemd` unit with restart-on-failure and graceful stop handling.
+- Bash management menu for service status, start/stop/restart, journal inspection, manual backup, resource review and timer listing.
+- Scheduled backup and periodic restart; exact operational schedule omitted.
+- SteamCMD update option designed, but the update path was not demonstrated in a controlled test.
+
+## Verification commands
+```bash
+systemctl status <service>.service
+systemctl is-enabled <service>.service
+journalctl -u <service>.service --no-pager -n 50
+systemctl list-timers --all
+```
+
+The source shows an active and enabled service. Automated timer registration was reported, not separately captured. Example commands are intentionally placeholders; no startup secret or live configuration is included.
+
+## Selected evidence
+
+![05 systemd service enabled and active](evidence/05_systemd_service_enabled_and_active.png)
+
+[Return to portfolio](../../../README.md)

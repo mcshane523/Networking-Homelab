@@ -1,0 +1,7 @@
+backup_id,vm_id,backup_time,backup_type,storage_target,backup_status,backup_size_gb
+1,1,2026-10-18 02:00:00,Full,Proxmox Backup Storage,Success,19.2
+2,2,2026-10-18 02:30:00,Full,Proxmox Backup Storage,Success,11.4
+3,3,2026-10-19 01:15:00,Full,Local NAS,Failed,0
+4,1,2026-10-20 02:00:00,Incremental,Proxmox Backup Storage,Success,2.7
+5,4,2026-10-20 03:10:00,Full,Local NAS,Success,8.15
+6,3,2026-10-21 01:15:00,Full,Local NAS,Success,6.35

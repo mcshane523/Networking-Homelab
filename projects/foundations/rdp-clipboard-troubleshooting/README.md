@@ -1,0 +1,23 @@
+# Windows remote administration & clipboard recovery
+
+> Personal homelab case study · RDP clipboard transfer verified
+
+## Problem
+Browser-console clipboard limitations impeded frequent PowerShell administration. SPICE/VirtIO experiments introduced mouse pointer alignment problems.
+
+## Investigation and resolution
+- Tested SPICE Guest Tools, VirtIO Serial Driver, display modes and a full VM stop/start.
+- Simplified routine Windows administration by selecting Microsoft Remote Desktop.
+- Corrected a local/Microsoft account versus server/domain credential-context error, then established the RDP session with the intended account.
+- Retained NLA and validated clipboard redirection by pasting text inside the guest.
+
+## Design decision
+Use the hypervisor console for boot, recovery and lifecycle management; RDP for routine administration on the private lab network. In more sensitive networks, restrict RDP to approved admin sources, use trusted certificates and controlled remote access, and evaluate disabling clipboard redirection.
+
+No Internet-facing RDP is part of this project. See also [RDP listener recovery](../../networking/09-rdp-service-recovery/README.md).
+
+## Selected evidence
+
+![15 clipboard test success](evidence/15_clipboard_test_success.png)
+
+[Return to portfolio](../../../README.md)

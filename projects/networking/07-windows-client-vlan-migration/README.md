@@ -1,0 +1,42 @@
+# Windows 11 Domain Client VLAN Integration
+
+> Hands-on private lab | Sanitized portfolio edition
+
+## Objective
+
+Move a domain-joined client on the second hypervisor into the server VLAN and retain domain trust.
+
+## Implementation
+
+- Verified the original client address, DNS and additional unconfigured NIC.
+- Assigned a static IPv4 address on the tagged NIC and confirmed Preferred state and gateway reachability.
+- Pointed the client at the migrated AD DNS server and configured the VLAN default route.
+- Disabled the old NIC, reconnected by RDP at the new address, and tested internet, DNS and domain secure channel.
+- Re-ran the connectivity checks after the firewall policy was applied.
+
+## Verification and observed outcome
+
+Test-ComputerSecureChannel returned True; public DNS names resolved and IPv4 internet ping returned 4/4 replies, 0% loss. Remote Desktop reconnected using the new address.
+
+## Evidence
+
+**New client IPv4 address reached Preferred state; address masked.**
+
+![New client IPv4 address reached Preferred state; address masked.](evidence/static-address-state.png)
+
+**Secure-channel test True; four internet ping replies and zero loss; DNS answer addresses removed.**
+
+![Secure-channel test True; four internet ping replies and zero loss; DNS answer addresses removed.](evidence/domain-trust-and-ping.png)
+
+## Scope and limitations
+
+A fresh uncached DNS lookup after the final cache flush, explicit GPO refresh, interactive domain logon, and reboot persistence can be verified in a future maintenance window. No claim of new domain join or GPO migration.
+
+## Reproducibility and security
+
+Screenshots are selected original captures, cropped or irreversibly masked where necessary. Real network identifiers, credentials, and secret material are omitted. Example configurations, where included, are reconstructed and use documentation-only addresses or placeholders; adapt and test locally rather than importing blindly. No actual firewall backup is distributed.
+
+## References
+
+- [Microsoft secure channel](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/test-computersecurechannel)
+- [DNS client recommendations](https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/best-practices-for-dns-client-settings)

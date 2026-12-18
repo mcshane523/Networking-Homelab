@@ -1,0 +1,34 @@
+PASS seed operating_systems: 5
+PASS seed vlans: 2
+PASS seed physical_hosts: 3
+PASS seed virtual_machines: 4
+PASS seed lab_users: 3
+PASS seed services: 6
+PASS seed vm_services: 7
+PASS seed host_services: 3
+PASS seed backups: 6
+PASS seed maintenance_records: 5
+PASS view vw_vm_inventory: 4
+PASS view vw_host_inventory: 3
+PASS view vw_vm_services: 7
+PASS view vw_host_services: 3
+PASS view vw_backup_health: 6
+PASS view vw_maintenance_history: 5
+PASS view vw_vlan_utilization: 2
+PASS view vw_vm_inventory: 4
+PASS foreign-key check
+PASS many-to-many in both directions
+PASS null primary key rejected
+PASS orphan FK rejected
+PASS duplicate composite PK rejected
+PASS invalid port rejected
+PASS mutually exclusive maintenance target
+PASS resource constraint
+PASS create using application save function
+PASS update using application save function
+PASS persistence after reopen
+PASS three parameterized filters and master-detail including empty host
+PASS delete using application function
+PASS referenced service deletion rejected
+PASS integrity check
+ALL TESTS PASSED

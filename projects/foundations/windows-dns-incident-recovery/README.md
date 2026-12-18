@@ -1,0 +1,34 @@
+# Windows Server network and DNS incident recovery
+
+> Personal homelab case study · IPv4 internet and DNS restored
+
+## Incident
+After a power outage and network renumbering, the domain controller lost internet connectivity.
+
+| Diagnostic step | Observed result |
+|---|---|
+| NIC and gateway inspection | Static settings still referenced the previous subnet |
+| Verify active pfSense LAN and DHCP scope | Identified the correct subnet and a conflict-free static assignment |
+| Correct static addressing; test an external IPv4 address | Routing recovered; 0% packet loss |
+| DNS service and port inspection | Service running and TCP/UDP 53 listening |
+| Internal authoritative DNS test | Domain controller name resolved |
+| External name lookup | Failed until the obsolete DNS forwarder was corrected |
+| IPv4 vs IPv6 test | IPv4 succeeded; selected IPv6 path was unusable |
+
+## Resolution
+Readdressed the DC outside the DHCP pool, retained self-hosted AD DNS, corrected the DNS forwarder, restarted the relevant DNS service and flushed the resolver cache. Diagnosed the remaining IPv6 issue separately. The lab temporarily disabled the unusable adapter binding; production systems should establish proper IPv6 connectivity rather than apply this workaround indiscriminately.
+
+## Diagnostic reference
+```powershell
+ipconfig /all
+Get-Service DNS
+Get-NetTCPConnection -LocalPort 53 -State Listen
+Get-NetUDPEndpoint -LocalPort 53
+Get-DnsServerForwarder
+Resolve-DnsName example.com
+Test-Connection 1.1.1.1 -Count 4
+```
+
+The documented recovery was verified over IPv4. This case is a sanitized narrative derived from the August 27 lab report; raw captures and live subnet values are withheld.
+
+[Return to portfolio](../../../README.md)

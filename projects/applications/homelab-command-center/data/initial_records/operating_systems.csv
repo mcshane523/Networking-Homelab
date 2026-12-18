@@ -1,0 +1,6 @@
+os_id,os_name,os_version,vendor
+1,Proxmox VE,8.x,Proxmox Server Solutions
+2,pfSense CE,2.8.1,Netgate
+3,Windows Server,2025,Microsoft
+4,Windows 11,24H2,Microsoft
+5,Ubuntu Server,24.04 LTS,Canonical

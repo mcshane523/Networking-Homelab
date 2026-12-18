@@ -1,0 +1,4 @@
+user_id,username,access_role,account_status
+1,lab_admin,Administrator,Active
+2,lab_operator,Operator,Active
+3,audit_viewer,Read Only,Disabled

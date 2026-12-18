@@ -1,0 +1,6 @@
+maintenance_id,host_id,vm_id,performed_by_user_id,maintenance_time,activity,outcome
+1,1,,1,2026-10-12 12:00:00,Review Proxmox updates,Completed
+2,,1,1,2026-10-14 09:30:00,Confirm domain controller DNS,Completed
+3,3,,2,2026-10-16 16:45:00,Review firewall rules,Completed
+4,,3,2,2026-10-21 14:00:00,Investigate failed backup,Pending
+5,,4,1,2026-10-22 11:15:00,Check monitoring dashboard,Completed
