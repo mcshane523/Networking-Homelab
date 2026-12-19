@@ -1,5 +1,8 @@
 # Validation and evidence register
 
+[Portfolio](../README.md) · [Project index](project-index.md) · [Skills map](skills-map.md)
+
+
 | Finding | Documented result | Limit |
 |---|---|---|
 | Two-node cluster | Quorum reported and both nodes reachable | No HA/failover test |

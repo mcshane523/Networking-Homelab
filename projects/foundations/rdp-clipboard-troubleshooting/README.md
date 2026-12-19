@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Systems & virtualization](../../../docs/project-index.md#systems--virtualization)
+
+![Systems & virtualization — 7 documented cases in this track](../../../assets/portfolio/foundations.svg)
+
 # Windows remote administration & clipboard recovery
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| SPICE, VirtIO, RDP, NLA | RDP clipboard transfer verified |
 
 > Personal homelab case study · RDP clipboard transfer verified
 
@@ -33,3 +41,7 @@ No Internet-facing RDP is part of this project. See also [RDP listener recovery]
 Test approved RDP access with clipboard enabled and disabled on a disposable guest, validate NLA, and retain console access as the rollback path.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Active Directory · Group Policy security baseline](../active-directory-gpo-hardening/README.md) · [Next: Windows Server network and DNS incident recovery](../windows-dns-incident-recovery/README.md) · [All cases](../../../docs/project-index.md)

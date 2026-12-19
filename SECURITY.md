@@ -1,5 +1,7 @@
 # Security and public disclosure
 
+[Portfolio](README.md) · [Project index](docs/project-index.md) · [Repository checks](docs/repository-checks.md)
+
 This repository is public. It contains personal lab case studies, sanitized evidence and reconstructed reference configurations. Do not commit live credentials, SSH private keys, firewall configuration exports, private screenshots, live addressing, packet captures, employer/customer data, or populated database binaries. Historical Git objects may retain previously published content; a working-tree redaction does not remove earlier versions.
 
 Use RFC 5737 TEST-NET values or clearly marked placeholders for examples. Never apply an example blindly to a live network. Before publishing a screenshot, crop or irreversibly mask IPs, identifiers, keys, addresses, account names and extraneous desktop content; strip metadata and re-review the final pixels. Validate assertions against the source evidence.

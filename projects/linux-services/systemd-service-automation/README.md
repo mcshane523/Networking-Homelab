@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Linux & service operations](../../../docs/project-index.md#linux--service-operations)
+
+![Linux & service operations — 7 documented cases in this track](../../../assets/portfolio/linux-services.svg)
+
 # Linux service management & automation
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| systemd units, Bash administration and timers | Service active; maintenance timers reported registered |
 
 > Personal homelab case study · Service active; maintenance timers reported registered
 
@@ -31,3 +39,7 @@ The source shows an active and enabled service. Automated timer registration was
 Test a planned restart, timer execution and failure outcome on a disposable workload; confirm the original service state and record journal results without service identity or endpoint details.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Virtualized Linux dedicated server](../virtualized-game-server/README.md) · [Next: Remote workload connectivity & NAT](../remote-service-networking/README.md) · [All cases](../../../docs/project-index.md)

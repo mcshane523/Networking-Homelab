@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Defensive security research](../../../docs/project-index.md#defensive-security-research)
+
+![Defensive security research — 5 documented cases in this track](../../../assets/portfolio/security-research.svg)
+
 # Server hardening and monitoring implementation plan
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Baselines, least privilege, logging, recovery | Academic design; deployment not claimed |
 
 **Academic architecture and rollout deliverable · proposed controls, not deployed**
 
@@ -29,3 +37,7 @@ The coursework proposed critical-alert acknowledgement and scheduled recovery ob
 Pilot the proposed baseline on a disposable machine, test access and a benign alert, document approved exceptions and prove rollback before considering rollout.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Next: Digital forensics and incident response](../digital-forensics-incident-response/README.md) · [All cases](../../../docs/project-index.md)

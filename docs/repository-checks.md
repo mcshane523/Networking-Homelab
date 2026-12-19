@@ -1,5 +1,8 @@
 # Repository checks
 
+[Portfolio](../README.md) · [Project index](project-index.md) · [Skills map](skills-map.md) · [Validation register](validation-register.md)
+
+
 From the repository root, run with Python 3.10 or later:
 
 ```sh

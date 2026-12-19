@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Networks & segmentation](../../../docs/project-index.md#networks--segmentation)
+
+![Networks & segmentation — 11 documented cases in this track](../../../assets/portfolio/networking.svg)
+
 # Cisco IOS routing and switching practice
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Connected routes, OSPF mode and verification | CLI troubleshooting; full convergence unverified |
 
 **Simulator practice · recorded CLI troubleshooting · illustrative reference**
 
@@ -25,3 +33,7 @@ Connected route inspection and the incorrect CLI mode were observed. The example
 In the isolated simulator, capture OSPF neighbor state, learned routes and a successful cross-LAN ping; disconnect a link in the exercise and record the observed reconvergence separately.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Enterprise network capstone](../10-enterprise-homelab-capstone/README.md) · [All cases](../../../docs/project-index.md)

@@ -1,5 +1,8 @@
 # Infrastructure incident triage
 
+[Portfolio](../README.md) · [Project index](project-index.md) · [Skills map](skills-map.md) · [Validation register](validation-register.md)
+
+
 A generic operational playbook distilled from broad infrastructure administration practices. No actual organization, customer, live endpoint or production configuration is represented.
 
 ## Workflow

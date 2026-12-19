@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Linux & service operations](../../../docs/project-index.md#linux--service-operations)
+
+![Linux & service operations — 7 documented cases in this track](../../../assets/portfolio/linux-services.svg)
+
 # Linux resource monitoring & latency investigation
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| top, free, CPU/memory triage | Point-in-time baseline captured |
 
 > Personal homelab case study · Point-in-time baseline captured
 
@@ -32,3 +40,7 @@ Sample resources across active workload periods, measure client-to-server latenc
 Capture repeated CPU, memory and network measurements during an observed lag interval; compare against an idle baseline and record sampling cadence before sizing changes.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Backup & recovery automation](../backup-recovery-automation/README.md) · [Next: Linux performance and log analysis](../linux-performance-log-analysis/README.md) · [All cases](../../../docs/project-index.md)

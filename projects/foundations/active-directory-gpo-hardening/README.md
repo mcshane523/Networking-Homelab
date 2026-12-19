@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Systems & virtualization](../../../docs/project-index.md#systems--virtualization)
+
+![Systems & virtualization — 7 documented cases in this track](../../../assets/portfolio/foundations.svg)
+
 # Active Directory · Group Policy security baseline
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Defender Firewall, auditing, SMB signing, workstation GPO | GPO application and client firewall settings verified |
 
 > Personal homelab case study · GPO application and client firewall settings verified
 
@@ -54,3 +62,7 @@ This is an isolated workstation baseline; no claim of full CIS benchmark complia
 Check resultant policy on a test workstation, generate one benign audited event, and test SMB signing against an authorized share. Retain a test OU and unlink the new GPO if login or access is affected.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Windows Server 2025 · Active Directory & DNS](../windows-server-ad-dns/README.md) · [Next: Windows remote administration & clipboard recovery](../rdp-clipboard-troubleshooting/README.md) · [All cases](../../../docs/project-index.md)

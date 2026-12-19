@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Defensive security research](../../../docs/project-index.md#defensive-security-research)
+
+![Defensive security research — 5 documented cases in this track](../../../assets/portfolio/security-research.svg)
+
 # Digital forensics & incident-response training
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Evidence handling, legal and ethical considerations | Guided learning rooms completed |
 
 **Completed guided learning rooms · not a professional forensic investigation**
 
@@ -26,3 +34,7 @@ Completion evidence exists for the guided rooms. These learning records do not d
 Practice with a synthetic file set: hash the originals, work on a copy, record acquisition and disposition in a case log, and compare final hashes. No real evidence or third-party files are needed.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Server hardening and monitoring plan](../server-hardening-monitoring-plan/README.md) · [Next: Cyber governance and compliance tabletop](../governance-compliance-tabletop/README.md) · [All cases](../../../docs/project-index.md)

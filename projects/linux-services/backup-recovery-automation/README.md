@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Linux & service operations](../../../docs/project-index.md#linux--service-operations)
+
+![Linux & service operations — 7 documented cases in this track](../../../assets/portfolio/linux-services.svg)
+
 # Backup & recovery automation
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Bash, tar, systemd timers, retention and integrity checks | Automation documented; restore not tested |
 
 > Personal homelab case study · Automation documented; restore not tested
 
@@ -29,3 +37,7 @@ Perform a non-destructive restore into an isolated location, validate ownership 
 Record archive verification and a checksum manifest, restore into a disposable directory, compare restored content and permissions, and verify service recovery before testing retention.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Remote workload connectivity & NAT](../remote-service-networking/README.md) · [Next: Linux resource monitoring & latency investigation](../resource-monitoring/README.md) · [All cases](../../../docs/project-index.md)

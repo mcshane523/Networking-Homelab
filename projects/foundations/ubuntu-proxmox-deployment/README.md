@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Systems & virtualization](../../../docs/project-index.md#systems--virtualization)
+
+![Systems & virtualization — 7 documented cases in this track](../../../assets/portfolio/foundations.svg)
+
 # Ubuntu Server deployment on Proxmox
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| KVM/QEMU, Ubuntu, SSH, QEMU Guest Agent | Guest installed and agent integration validated |
 
 > Personal homelab case study · Guest installed and agent integration validated
 
@@ -36,3 +44,7 @@ Original guest-agent status excerpt cropped from the historical presentation to 
 Verify guest agent state after a planned guest reboot, check SSH host-key verification and document successful restore of a disposable VM before claiming recovery capability.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Infrastructure build & Proxmox cluster](../pfsense-proxmox-cluster/README.md) · [Next: Windows Server 2025 · Active Directory & DNS](../windows-server-ad-dns/README.md) · [All cases](../../../docs/project-index.md)

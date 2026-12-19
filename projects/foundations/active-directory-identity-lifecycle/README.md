@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Systems & virtualization](../../../docs/project-index.md#systems--virtualization)
+
+![Systems & virtualization — 7 documented cases in this track](../../../assets/portfolio/foundations.svg)
+
 # Active Directory identity lifecycle | Joiner, mover, leaver
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Joiner/mover/leaver, role groups and deprovisioning | Disabled test identity; role revoked |
 
 **Hands-on lab · evidence retained · isolated directory**
 
@@ -35,3 +43,7 @@ The original ADUC and PowerShell records show the complete joiner/mover/leaver s
 In an isolated domain, grant a fictional role access to a test share; test that role change and leaver disablement deny the intended new sessions. Assess session/token lifetime separately.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Windows Server network and DNS incident recovery](../windows-dns-incident-recovery/README.md) · [All cases](../../../docs/project-index.md)

@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Networks & segmentation](../../../docs/project-index.md#networks--segmentation)
+
+![Networks & segmentation — 11 documented cases in this track](../../../assets/portfolio/networking.svg)
+
 # 802.1Q VLAN Segmentation
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Tagged switch ports, native management, routed server VLAN | Guest gateway and external connectivity verified |
 
 > Hands-on private lab | Sanitized portfolio edition
 
@@ -46,3 +54,7 @@ Historical evidence and reconstructed examples follow the [security and disclosu
 Verify PVID and tagged/untagged membership on each participating port, then test one guest per hypervisor before removing temporary access. Retain local switch access and the previous port configuration. See the [port plan](switch-port-plan.md).
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: SSH public-key authentication](../02-ssh-authentication-troubleshooting/README.md) · [Next: Proxmox virtual networking](../04-proxmox-virtual-networking/README.md) · [All cases](../../../docs/project-index.md)

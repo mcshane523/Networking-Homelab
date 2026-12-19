@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Infrastructure tooling](../../../docs/project-index.md#infrastructure-tooling)
+
+![Infrastructure tooling — 2 documented cases in this track](../../../assets/portfolio/applications.svg)
+
 # Responsive web development portfolio
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Three responsive HTML/CSS prototypes | Local static demos; no backend |
 
 **Original academic web development prototypes · local demos**
 
@@ -21,3 +29,7 @@ These are frontend prototypes, not secure production services. No authentication
 Check keyboard-only navigation, responsive widths, and browser console errors; attempt a dummy submission with scripts disabled to verify that no form data is transmitted.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: HomeLab Command Center](../homelab-command-center/README.md) · [All cases](../../../docs/project-index.md)

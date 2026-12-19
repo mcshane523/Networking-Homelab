@@ -1,5 +1,8 @@
 # Technical skills and evidence map
 
+[Portfolio](../README.md) · [Project index](project-index.md) · [Validation register](validation-register.md)
+
+
 This map selects representative cases, not a claim of professional certification or production deployment. Open the linked project for the actual evidence and limits.
 
 | Competency | Representative work | Evidence / qualification |

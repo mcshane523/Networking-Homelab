@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Infrastructure tooling](../../../docs/project-index.md#infrastructure-tooling)
+
+![Infrastructure tooling — 2 documented cases in this track](../../../assets/portfolio/applications.svg)
+
 # HomeLab Command Center
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Python, Tkinter, SQLite, relational design & automated tests | Working desktop application; database tests included |
 
 > Personal homelab case study · Working desktop application; database tests included
 
@@ -55,3 +63,7 @@ The local UI is not an authenticated multi-user CMDB. All credentials, real netw
 Keep database integrity tests separate from GUI acceptance; test screen navigation and keyboard interaction manually with synthetic records in a disposable database.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Next: Responsive web development](../responsive-web-development/README.md) · [All cases](../../../docs/project-index.md)
