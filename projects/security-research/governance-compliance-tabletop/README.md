@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Defensive security research](../../../docs/project-index.md#defensive-security-research)
+
+![Defensive security research — 5 documented cases in this track](../../../assets/portfolio/security-research.svg)
+
 # Cyber governance, access revocation & breach-response tabletop
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Access revocation and breach escalation | Fictional academic scenarios |
 
 **Academic scenario analysis · fictional organizations and incidents**
 
@@ -21,3 +29,7 @@ The work is an academic analysis and recommended controls, not an actual breach,
 Run the fictional scenario with an explicit event timeline, decision owner and escalation checkpoints; record which proposed controls were tested and which remain recommendations.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Digital forensics and incident response](../digital-forensics-incident-response/README.md) · [Next: Software supply-chain security](../software-supply-chain-risk/README.md) · [All cases](../../../docs/project-index.md)

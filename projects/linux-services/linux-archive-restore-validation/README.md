@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Linux & service operations](../../../docs/project-index.md#linux--service-operations)
+
+![Linux & service operations — 7 documented cases in this track](../../../assets/portfolio/linux-services.svg)
+
 # Linux archive creation and restore verification
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Tar archives and file-level recovery | Four test files restored |
 
 **Hands-on server administration coursework · historical evidence**
 
@@ -35,3 +43,7 @@ Four files were restored in the documented lab. The original evidence verifies f
 Capture the exit status of a recursive content comparison or hashes from a new isolated test; retain an original copy and distinguish file recovery from application recovery.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Linux performance and log analysis](../linux-performance-log-analysis/README.md) · [All cases](../../../docs/project-index.md)

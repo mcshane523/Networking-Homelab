@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Systems & virtualization](../../../docs/project-index.md#systems--virtualization)
+
+![Systems & virtualization — 7 documented cases in this track](../../../assets/portfolio/foundations.svg)
+
 # Windows Server network and DNS incident recovery
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| IPv4 routing, AD DNS, stale forwarders, IPv6 diagnosis | IPv4 internet and DNS restored |
 
 > Personal homelab case study · IPv4 internet and DNS restored
 
@@ -45,3 +53,7 @@ The documented recovery was verified over IPv4. This case is a sanitized narrati
 Verify stable authoritative and external resolution after a reboot, audit DNS forwarding and stale records, then diagnose IPv6 independently rather than disabling it as a general baseline.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Windows remote administration & clipboard recovery](../rdp-clipboard-troubleshooting/README.md) · [Next: Active Directory identity lifecycle](../active-directory-identity-lifecycle/README.md) · [All cases](../../../docs/project-index.md)

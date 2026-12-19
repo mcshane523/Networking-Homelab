@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Networks & segmentation](../../../docs/project-index.md#networks--segmentation)
+
+![Networks & segmentation — 11 documented cases in this track](../../../assets/portfolio/networking.svg)
+
 # SSH Public-Key Authentication & Troubleshooting
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Ed25519, SSHGuard and diagnostic runbook | Successful authenticated session |
 
 > Hands-on private lab | Sanitized portfolio edition
 
@@ -50,3 +58,7 @@ Historical evidence and reconstructed examples follow the [security and disclosu
 From an authorized management client, confirm a correct key works and an unauthorized key is rejected without changing SSHGuard or opening WAN SSH. Verify the host fingerprint out of band. See the [diagnostic runbook](diagnostic-runbook.md).
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: pfSense perimeter hardening](../01-pfsense-perimeter-hardening/README.md) · [Next: 802.1Q VLAN segmentation](../03-8021q-vlan-segmentation/README.md) · [All cases](../../../docs/project-index.md)

@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Defensive security research](../../../docs/project-index.md#defensive-security-research)
+
+![Defensive security research — 5 documented cases in this track](../../../assets/portfolio/security-research.svg)
+
 # Passive reconnaissance and asset discovery methodology
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| DNS and registration records | Academic practice; target details excluded |
 
 **Academic authorized learning · defensive documentation**
 
@@ -20,3 +28,7 @@ Use the reserved example domain `example.com` for harmless demonstrations. This 
 Use only a reserved example domain or an explicitly owned lab domain; record the source, time, observed record and uncertainty, then compare against a fictional asset inventory.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Software supply-chain security](../software-supply-chain-risk/README.md) · [All cases](../../../docs/project-index.md)

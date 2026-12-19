@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Networks & segmentation](../../../docs/project-index.md#networks--segmentation)
+
+![Networks & segmentation — 11 documented cases in this track](../../../assets/portfolio/networking.svg)
+
 # Windows 11 Domain Client VLAN Integration
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Domain trust, static networking and endpoint testing | Secure channel True; IPv4 4/4 |
 
 > Hands-on private lab | Sanitized portfolio edition
 
@@ -46,3 +54,7 @@ Historical evidence and reconstructed examples follow the [security and disclosu
 Run the [read-only verification script](validate-client.ps1) following a reboot; verify DNS and the secure channel, then test a fresh management connection from an approved source. Restore the former NIC configuration if needed.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Active Directory DNS migration](../06-active-directory-dns-migration/README.md) · [Next: Stateful firewall validation](../08-firewall-policy-validation/README.md) · [All cases](../../../docs/project-index.md)

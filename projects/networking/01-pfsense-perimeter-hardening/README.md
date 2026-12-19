@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Networks & segmentation](../../../docs/project-index.md#networks--segmentation)
+
+![Networks & segmentation — 11 documented cases in this track](../../../assets/portfolio/networking.svg)
+
 # pfSense Perimeter Hardening & Configuration Backup
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| WAN policy, HTTPS and encrypted config backup | Validated controls; restore untested |
 
 > Hands-on private lab | Sanitized portfolio edition
 
@@ -55,3 +63,7 @@ Historical evidence and reconstructed examples follow the [security and disclosu
 Restore the encrypted configuration into a disposable firewall of a compatible version; verify login, interfaces, and policy, then destroy the test copy. Keep the backup and passphrase separate. See the [recovery checklist](backup-and-recovery.md).
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Next: SSH public-key authentication](../02-ssh-authentication-troubleshooting/README.md) · [All cases](../../../docs/project-index.md)

@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Systems & virtualization](../../../docs/project-index.md#systems--virtualization)
+
+![Systems & virtualization — 7 documented cases in this track](../../../assets/portfolio/foundations.svg)
+
 # Infrastructure build & Proxmox cluster
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| pfSense, DHCP/NAT, managed switching, Corosync | Two-node quorum and IPv4 connectivity verified |
 
 > Personal homelab case study · Two-node quorum and IPv4 connectivity verified
 
@@ -40,3 +48,7 @@ Two nodes on local storage are not evidence of high availability. Shared storage
 In a maintenance exercise with recovery access, document quorum behavior and restore a disposable guest from backup. Do not induce failure on a live cluster or infer HA from quorum.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Next: Ubuntu Server deployment on Proxmox](../ubuntu-proxmox-deployment/README.md) · [All cases](../../../docs/project-index.md)

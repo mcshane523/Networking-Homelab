@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Networks & segmentation](../../../docs/project-index.md#networks--segmentation)
+
+![Networks & segmentation — 11 documented cases in this track](../../../assets/portfolio/networking.svg)
+
 # Proxmox Dual-Node Virtual Network Architecture
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| VLAN-aware Linux bridges and tagged vNICs | Both nodes configured and guest paths tested |
 
 > Hands-on private lab | Sanitized portfolio edition
 
@@ -48,3 +56,7 @@ Historical evidence and reconstructed examples follow the [security and disclosu
 Capture `bridge vlan show` on each host, compare intended tag membership, test management and guest connectivity, and restore the prior bridge configuration from local console if management fails. See the [example bridge fragment](bridge.example.conf).
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: 802.1Q VLAN segmentation](../03-8021q-vlan-segmentation/README.md) · [Next: Ubuntu network migration](../05-ubuntu-network-migration/README.md) · [All cases](../../../docs/project-index.md)

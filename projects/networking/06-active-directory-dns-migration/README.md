@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Networks & segmentation](../../../docs/project-index.md#networks--segmentation)
+
+![Networks & segmentation — 11 documented cases in this track](../../../assets/portfolio/networking.svg)
+
 # Active Directory Domain Controller & DNS Migration
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Staged readdressing, AD-integrated DNS and health checks | DNS registration and dcdiag observed |
 
 > Hands-on private lab | Sanitized portfolio edition
 
@@ -52,3 +60,7 @@ Historical evidence and reconstructed examples follow the [security and disclosu
 Confirm an AD-aware system-state backup and recovery access, then run a full DNS diagnostic and inspect stale A/AAAA records; retain a documented rollback until client authentication and DNS are verified. See the [migration runbook](migration-runbook.md).
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Ubuntu network migration](../05-ubuntu-network-migration/README.md) · [Next: Windows client VLAN integration](../07-windows-client-vlan-migration/README.md) · [All cases](../../../docs/project-index.md)

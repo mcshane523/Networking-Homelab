@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Linux & service operations](../../../docs/project-index.md#linux--service-operations)
+
+![Linux & service operations — 7 documented cases in this track](../../../assets/portfolio/linux-services.svg)
+
 # Remote workload connectivity & NAT
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| pfSense IPv4 NAT, UDP sockets, end-to-end testing | Remote connection reported successful |
 
 > Personal homelab case study · Remote connection reported successful
 
@@ -30,3 +38,7 @@ No external scanner or continuous availability measurement is claimed.
 Validate the permitted workload from an authorized external client, verify management remains inaccessible through the edge, and document removal of the temporary forwarding rule if no longer needed.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Linux service management & automation](../systemd-service-automation/README.md) · [Next: Backup & recovery automation](../backup-recovery-automation/README.md) · [All cases](../../../docs/project-index.md)

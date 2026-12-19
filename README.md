@@ -1,8 +1,12 @@
+![Michael McShane — networking, systems administration and cybersecurity](assets/portfolio/hero.svg)
+
 # Networking Homelab
 
-**Michael McShane | Network & Systems Administration | Cybersecurity**
+**32 documented cases · Network & systems administration · Cybersecurity**
 
-Hands-on infrastructure projects from an independently operated homelab: networking, virtualization, Linux and Windows Server administration, security controls, incident recovery, and software tooling. **32 documented cases** include real lab work, a desktop application, simulator exercises, and clearly labeled academic designs.
+Hands-on infrastructure projects from an independently operated homelab: networking, virtualization, Linux and Windows Server administration, security controls, incident recovery, and software tooling. Includes real lab work, a desktop application, simulator exercises and clearly labeled academic designs.
+
+[Project index](docs/project-index.md) · [Skills & evidence](docs/skills-map.md) · [Validation register](docs/validation-register.md) · [LinkedIn](https://www.linkedin.com/in/michael-mcshane-35362a1b3/)
 
 ## Start here
 
@@ -13,6 +17,18 @@ Hands-on infrastructure projects from an independently operated homelab: network
 | [Active Directory security baseline](projects/foundations/active-directory-gpo-hardening/README.md) | Group Policy, endpoint firewall, account and SMB hardening | GPO application and client firewall profiles verified |
 | [Linux service operations](projects/linux-services/systemd-service-automation/README.md) | systemd, service recovery, scheduled maintenance | Enabled and active service documented; scheduled execution not independently evidenced |
 | [HomeLab Command Center](projects/applications/homelab-command-center/README.md) | Python, SQLite, relational design and tests | Reproducible local inventory app with automated integrity and CRUD tests |
+
+## Portfolio tracks
+
+![Portfolio coverage: 11 Networks & segmentation, 7 Systems & virtualization, 7 Linux & service operations, 2 Infrastructure tooling, 5 Defensive security research](assets/portfolio/coverage.svg)
+
+| Track | Explore |
+|---|---|
+| [Networks & segmentation (11)](docs/project-index.md#networks--segmentation) | pfSense, VLANs, NAT, firewall policy and network recovery |
+| [Systems & virtualization (7)](docs/project-index.md#systems--virtualization) | Hypervisors, Active Directory, Group Policy and Windows recovery |
+| [Linux & service operations (7)](docs/project-index.md#linux--service-operations) | Linux services, performance, connectivity and file-level recovery |
+| [Infrastructure tooling (2)](docs/project-index.md#infrastructure-tooling) | Reproducible local application and static web prototypes |
+| [Defensive security research (5)](docs/project-index.md#defensive-security-research) | Academic designs, defensive methodology and guided training |
 
 ## Architecture
 
@@ -32,15 +48,16 @@ flowchart TD
 
 Historical logical view; sanitized addresses and identifiers. See [architecture and trust boundaries](projects/networking/10-enterprise-homelab-capstone/architecture.md) and [acceptance tests](projects/networking/10-enterprise-homelab-capstone/acceptance-tests.md).
 
-## Explore the portfolio
+## Operations, evidence & quality
 
-- [Complete project index](docs/project-index.md) — all 32 cases, with outcomes and limitations
-- [Skills and evidence map](docs/skills-map.md) — projects organized by technical competency
-- [Validation and evidence register](docs/validation-register.md) — what was and was not demonstrated
-- [Infrastructure incident triage](docs/infrastructure-incident-triage.md) — read-only diagnostic reference
-- [Security and disclosure](SECURITY.md) — public repository safety and reporting
-- [Security control evidence](docs/security-control-map.md) — high-level NIST CSF alignment and remaining validation
-- [Repository checks](docs/repository-checks.md) — reproducible local checks
+| Reference | Purpose |
+|---|---|
+| [Skills and evidence map](docs/skills-map.md) | Map technical competencies to evidence |
+| [Validation and evidence register](docs/validation-register.md) | What was and was not demonstrated |
+| [Infrastructure incident triage](docs/infrastructure-incident-triage.md) | Read-only diagnostic guide |
+| [Security control evidence](docs/security-control-map.md) | High-level NIST CSF alignment and remaining validation |
+| [Repository checks](docs/repository-checks.md) | Reproducible local checks and CI instructions |
+| [Security and disclosure](SECURITY.md) | Public repository safety and reporting |
 
 ## Scope and integrity
 

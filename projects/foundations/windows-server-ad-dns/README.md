@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Systems & virtualization](../../../docs/project-index.md#systems--virtualization)
+
+![Systems & virtualization — 7 documented cases in this track](../../../assets/portfolio/foundations.svg)
+
 # Windows Server 2025 · Active Directory & DNS
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| AD DS, DNS, OU/RBAC design, GPO, PowerShell | Domain promotion and directory diagnostics validated |
 
 > Personal homelab case study · Domain promotion and directory diagnostics validated
 
@@ -41,3 +49,7 @@ This is single-controller lab validation, not a multi-site AD replication, produ
 Run full DNS and directory health tests, verify domain join on a disposable client, then perform a documented recovery exercise from a system-state backup in an isolated network.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Ubuntu Server deployment on Proxmox](../ubuntu-proxmox-deployment/README.md) · [Next: Active Directory · Group Policy security baseline](../active-directory-gpo-hardening/README.md) · [All cases](../../../docs/project-index.md)

@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Networks & segmentation](../../../docs/project-index.md#networks--segmentation)
+
+![Networks & segmentation — 11 documented cases in this track](../../../assets/portfolio/networking.svg)
+
 # Remote Desktop Listener & Connectivity Recovery
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Windows service and TCP listener troubleshooting | Listener and TCP reachability restored |
 
 > Hands-on private lab | Sanitized portfolio edition
 
@@ -49,3 +57,7 @@ Historical evidence and reconstructed examples follow the [security and disclosu
 Capture listener and service state with the [read-only diagnostics](diagnostic-commands.ps1) before another intervention; test an approved source and denied source. Preserve NLA and console recovery.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Stateful firewall validation](../08-firewall-policy-validation/README.md) · [Next: Enterprise network capstone](../10-enterprise-homelab-capstone/README.md) · [All cases](../../../docs/project-index.md)

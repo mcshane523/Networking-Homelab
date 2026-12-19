@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Networks & segmentation](../../../docs/project-index.md#networks--segmentation)
+
+![Networks & segmentation — 11 documented cases in this track](../../../assets/portfolio/networking.svg)
+
 # Enterprise-Style Homelab Network Architecture | Capstone
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Cross-platform integration and acceptance testing | IPv4 boundary validated; IPv6 not verified |
 
 > Hands-on private lab | Sanitized portfolio edition
 
@@ -52,3 +60,7 @@ See [logical architecture and example address plan](architecture.md).
 Use the [acceptance matrix](acceptance-tests.md) to track the remaining assertions: IPv6 policy, same-segment access, management source restrictions and a non-destructive recovery drill. Do not reuse historical results as current measurements.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: RDP listener recovery](../09-rdp-service-recovery/README.md) · [Next: Cisco IOS routing and switching practice](../cisco-routing-switching-practice/README.md) · [All cases](../../../docs/project-index.md)

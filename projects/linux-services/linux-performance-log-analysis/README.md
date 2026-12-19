@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Linux & service operations](../../../docs/project-index.md#linux--service-operations)
+
+![Linux & service operations — 7 documented cases in this track](../../../assets/portfolio/linux-services.svg)
+
 # Linux performance monitoring and log analysis
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Resource monitoring and OS logs | Point-in-time monitoring captured |
 
 **Hands-on server administration coursework · historical evidence**
 
@@ -35,3 +43,7 @@ Use the native logging stack available to the distribution and record timestamps
 Collect repeated resource samples over a defined window and correlate time-bounded system logs against a known workload. Avoid exporting full journal data or changing services on the basis of one sample.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Linux resource monitoring & latency investigation](../resource-monitoring/README.md) · [Next: Linux archive and restore](../linux-archive-restore-validation/README.md) · [All cases](../../../docs/project-index.md)

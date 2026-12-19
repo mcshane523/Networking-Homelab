@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Linux & service operations](../../../docs/project-index.md#linux--service-operations)
+
+![Linux & service operations — 7 documented cases in this track](../../../assets/portfolio/linux-services.svg)
+
 # Virtualized Linux dedicated server
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Proxmox, Ubuntu Server, SteamCMD, workload migration | Startup and migrated world load observed |
 
 > Personal homelab case study · Startup and migrated world load observed
 
@@ -28,3 +36,7 @@ The server identity, world details and current endpoint are omitted from this pu
 Verify start-on-boot and service readiness during a planned host maintenance exercise, then restore a synthetic copy of workload data to a separate VM.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Next: Linux service management & automation](../systemd-service-automation/README.md) · [All cases](../../../docs/project-index.md)

@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Defensive security research](../../../docs/project-index.md#defensive-security-research)
+
+![Defensive security research — 5 documented cases in this track](../../../assets/portfolio/security-research.svg)
+
 # Software supply-chain security | SolarWinds case study
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Third-party trust and defensive controls | Historical research case study |
 
 **Academic case analysis · retrospective defensive research**
 
@@ -23,3 +31,7 @@ This is a retrospective synthesis, not reproduction of exploit steps or an origi
 Use a disposable application with pinned dependencies to document the inventory, review an update, test regressions and verify a rollback. Do not claim this recreates the historical incident.
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Cyber governance and compliance tabletop](../governance-compliance-tabletop/README.md) · [Next: Passive reconnaissance methodology](../passive-reconnaissance-methodology/README.md) · [All cases](../../../docs/project-index.md)

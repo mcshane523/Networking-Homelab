@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Networks & segmentation](../../../docs/project-index.md#networks--segmentation)
+
+![Networks & segmentation — 11 documented cases in this track](../../../assets/portfolio/networking.svg)
+
 # Stateful Inter-VLAN Firewall Policy & Validation
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Ordered IPv4 rules and monitored deny events | 17 matched deny events; HTTPS management blocked |
 
 > Hands-on private lab | Sanitized portfolio edition
 
@@ -51,3 +59,7 @@ Historical evidence and reconstructed examples follow the [security and disclosu
 Define the required outbound destinations and test both permitted and denied fresh sessions, including IPv6 separately. Never infer host-to-host isolation from routed firewall evidence. See the [ordered policy](policy.md).
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Windows client VLAN integration](../07-windows-client-vlan-migration/README.md) · [Next: RDP listener recovery](../09-rdp-service-recovery/README.md) · [All cases](../../../docs/project-index.md)

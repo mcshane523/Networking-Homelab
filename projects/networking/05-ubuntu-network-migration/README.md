@@ -1,4 +1,12 @@
+[Portfolio](../../../README.md) · [All cases](../../../docs/project-index.md) · [Networks & segmentation](../../../docs/project-index.md#networks--segmentation)
+
+![Networks & segmentation — 11 documented cases in this track](../../../assets/portfolio/networking.svg)
+
 # Ubuntu Server Network Migration
+
+| Technical focus | Documented outcome / scope |
+|---|---|
+| Static IPv4, route and DNS troubleshooting, Netplan | IPv4 4/4 replies after cutover |
 
 > Hands-on private lab | Sanitized portfolio edition
 
@@ -51,3 +59,7 @@ Historical evidence and reconstructed examples follow the [security and disclosu
 Test the intended IPv4 and DNS paths from the guest and the approved administrator client after reconnect and reboot; maintain console recovery. See the [Netplan example](90-servers-vlan.example.yaml) and [validation checklist](validation.md).
 
 [Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
+
+---
+
+**Continue exploring:** [Previous: Proxmox virtual networking](../04-proxmox-virtual-networking/README.md) · [Next: Active Directory DNS migration](../06-active-directory-dns-migration/README.md) · [All cases](../../../docs/project-index.md)

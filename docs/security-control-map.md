@@ -1,5 +1,8 @@
 # Security control evidence
 
+[Portfolio](../README.md) · [Project index](project-index.md) · [Skills map](skills-map.md) · [Validation register](validation-register.md)
+
+
 This is a high-level alignment of portfolio work with [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework/faqs) functions, not a compliance assessment. Status applies to the specific historical lab or local test only.
 
 | Function | Evidence or design | Status | Remaining evidence |
