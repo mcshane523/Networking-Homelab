@@ -104,6 +104,5 @@ Historical lab topology, not a live inventory. Addresses and identifying details
 - **Results:** observations are qualified by scope. Repeatable templates are not exported production settings; planned work is labeled as such.
 - **Reproducibility:** use the accompanying runbooks, read-only commands, example configurations and tested application in an authorized environment.
 - **Security:** refer to [public disclosure policy](SECURITY.md) and [validation and evidence register](docs/validation-register.md).
-- **Maintenance:** [portfolio publishing workflow](docs/portfolio-workflow.md) includes reusable AI-assisted documentation prompts, quality checks and a future-project template.
 
-The portfolio is independent lab work, not a disclosure of employer or customer environments. AI assistance was used for documentation, code development and portfolio organization; the lab implementation and observed validation are distinguished from suggested procedures.
+The portfolio is independent lab work, not a disclosure of employer or customer environments. Implemented lab work and observed validation are distinguished from proposed procedures.

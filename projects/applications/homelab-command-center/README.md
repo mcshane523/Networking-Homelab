@@ -3,7 +3,7 @@
 > Personal homelab case study · Working desktop application; database tests included
 
 ## Overview
-A local infrastructure inventory application centralizing physical hosts, virtual machines, VLANs, OS records, services, maintenance and backup history. Created as a university database project with AI-assisted schema, application and testing development; published here as a reproducible public portfolio edition.
+A local infrastructure inventory application centralizing physical hosts, virtual machines, VLANs, OS records, services, maintenance and backup history. Developed for a university database project; this public portfolio edition documents the schema, application functionality and reproducible tests.
 
 It uses illustrative records only. It does not connect to live devices, perform remote administration or collect telemetry.
 
