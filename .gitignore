@@ -21,3 +21,12 @@ Thumbs.db
 private/
 raw/
 *.zip
+# Additional credential and binary export formats
+*.p12
+*.kdbx
+id_rsa
+id_ed25519
+*.sql.gz
+*.dump
+*.log
+.envrc

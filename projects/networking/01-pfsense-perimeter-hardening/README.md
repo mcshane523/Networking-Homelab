@@ -43,9 +43,15 @@ No external port scan, TLS certificate audit, LAN management allowlist, or recov
 
 ## Reproducibility and security
 
-Screenshots are selected original captures, cropped or irreversibly masked where necessary. Real network identifiers, credentials, and secret material are omitted. Example configurations, where included, are reconstructed and use documentation-only addresses or placeholders; adapt and test locally rather than importing blindly. No actual firewall backup is distributed.
+Historical evidence and reconstructed examples follow the [security and disclosure policy](../../../SECURITY.md). Adapt examples in an authorized test environment; no live configuration backup is distributed.
 
 ## References
 
 - [Netgate firewall guidance](https://docs.netgate.com/pfsense/en/latest/firewall/configure.html)
 - [Remote GUI administration](https://docs.netgate.com/pfsense/en/latest/recipes/remote-firewall-administration.html)
+
+## Next acceptance check (proposed)
+
+Restore the encrypted configuration into a disposable firewall of a compatible version; verify login, interfaces, and policy, then destroy the test copy. Keep the backup and passphrase separate. See the [recovery checklist](backup-and-recovery.md).
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

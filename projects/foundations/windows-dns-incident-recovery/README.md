@@ -31,8 +31,6 @@ Test-Connection 1.1.1.1 -Count 4
 
 The documented recovery was verified over IPv4. This case is a sanitized narrative derived from the August 27 lab report; raw captures and live subnet values are withheld.
 
-[Return to portfolio](../../../README.md)
-
 
 ## Additional evidence (historical, public-safe excerpts)
 
@@ -41,3 +39,9 @@ The documented recovery was verified over IPv4. This case is a sanitized narrati
 - [Historical IPv6 destination-unreachable result for public host.](evidence/ipv6-reachability-failure.jpg)
 - [Forced IPv4 lookup and ping succeeded.](evidence/forced-ipv4-recovery.jpg)
 - [External hostname resolved and all four ping replies received.](evidence/dns-recovery-validation.jpg)
+
+## Next acceptance check (proposed)
+
+Verify stable authoritative and external resolution after a reboot, audit DNS forwarding and stale records, then diagnose IPv6 independently rather than disabling it as a general baseline.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

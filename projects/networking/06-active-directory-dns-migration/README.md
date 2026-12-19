@@ -39,10 +39,16 @@ A current AD-aware system-state backup was recommended but not evidenced. No ful
 
 ## Reproducibility and security
 
-Screenshots are selected original captures, cropped or irreversibly masked where necessary. Real network identifiers, credentials, and secret material are omitted. Example configurations, where included, are reconstructed and use documentation-only addresses or placeholders; adapt and test locally rather than importing blindly. No actual firewall backup is distributed.
+Historical evidence and reconstructed examples follow the [security and disclosure policy](../../../SECURITY.md). Adapt examples in an authorized test environment; no live configuration backup is distributed.
 
 ## References
 
 - [Microsoft DNS client settings](https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/best-practices-for-dns-client-settings)
 - [Multihomed DC DNS behavior](https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/active-directory-communication-fails)
 - [DCDiag](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/dcdiag)
+
+## Next acceptance check (proposed)
+
+Confirm an AD-aware system-state backup and recovery access, then run a full DNS diagnostic and inspect stale A/AAAA records; retain a documented rollback until client authentication and DNS are verified. See the [migration runbook](migration-runbook.md).
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

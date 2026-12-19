@@ -14,3 +14,9 @@ The original exercise explored WHOIS and DNS lookups using public information. T
 - Record the source, retrieval date, limitations and authorized scope.
 
 Use the reserved example domain `example.com` for harmless demonstrations. This case does not claim scanning, exploitation, vulnerability confirmation or authorization over third-party assets.
+
+## Next acceptance check (proposed)
+
+Use only a reserved example domain or an explicitly owned lab domain; record the source, time, observed record and uncertainty, then compare against a fictional asset inventory.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

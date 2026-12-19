@@ -8,7 +8,7 @@ A local infrastructure inventory application centralizing physical hosts, virtua
 It uses illustrative records only. It does not connect to live devices, perform remote administration or collect telemetry.
 
 ## Run locally
-Python 3.10+ with Tkinter and SQLite is required (on some Linux distributions, install the distribution's Tk package). No Python third-party packages are needed.
+Python 3.10+ with SQLite is required; the desktop UI also needs Tkinter (on some Linux distributions, install the distribution's Tk package). No Python third-party packages are needed.
 
 ```bash
 python app.py
@@ -38,12 +38,10 @@ erDiagram
 Ten related tables; many-to-many service assignments via composite-key junction tables. Maintenance targets either a physical host or a VM, not both. Seven SQL reporting views support search and filtering, including host/VM master-detail.
 
 ## Validation
-Tests use temporary databases and cover seed counts, joins, foreign keys, composite keys, invalid ports, maintenance targets, constraints, parameterized filtering, CRUD, persistence, and integrity.
+The database layer can be tested without a graphical display or Tkinter. Tests use temporary databases and cover seed counts, joins, foreign keys, composite keys, invalid ports, maintenance targets, constraints, parameterized filtering, CRUD, persistence, and integrity. Additional negative tests reject nonfinite resource values, stale updates, unknown SQL identifiers, SQL-like filter input and unrelated database schemas. New database creation is transactional; the desktop GUI still operates as a local-only demo.
 
 ## Limitations
 The local UI is not an authenticated multi-user CMDB. All credentials, real network addresses, actual database files, raw screenshots, and school submission bundles are excluded. The originally planned MySQL/web backend is not represented as completed.
-
-[Return to portfolio](../../../README.md)
 
 
 ## Additional evidence (historical, public-safe excerpts)
@@ -51,3 +49,9 @@ The local UI is not an authenticated multi-user CMDB. All credentials, real netw
 - [Create a synthetic service record, original application UI.](evidence/add-test-service.jpg)
 - [Edit the synthetic record, original application UI.](evidence/edit-test-service.jpg)
 - [Historical application test run, title bar excluded.](evidence/windows-test-results.jpg)
+
+## Next acceptance check (proposed)
+
+Keep database integrity tests separate from GUI acceptance; test screen navigation and keyboard interaction manually with synthetic records in a disposable database.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

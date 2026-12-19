@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <title>Contact | EagleShield Cybersecurity</title>
-<meta charset="UTF-8">
+<meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; base-uri 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="author" content="Michael McShane">
 <meta name="date" content="June 14, 2026">
@@ -26,7 +26,7 @@
     </nav>
   </div>
 </header>
-<main class="container page-layout"><h1>Contact Us</h1><p class="lead">Use the form below to request a consultation. This form is for demonstration only.</p><form class="contact-form" onsubmit="return false;"><label for="name">Name *</label><input id="name" name="name" type="text" required><label for="email">Email *</label><input id="email" name="email" type="email" required><label for="service">Service Needed</label><select id="service" name="service"><option>Security Assessment</option><option>Training</option><option>Incident Response Plan</option></select><label for="message">Message</label><textarea id="message" name="message" rows="5"></textarea><button type="submit">Submit</button></form><p><strong>Note:</strong> This is a student project website and does not send real messages.</p></main>
+<main class="container page-layout"><h1>Contact Us</h1><p class="lead">Use the form below to request a consultation. This form is for demonstration only.</p><p role="note"><strong>Local prototype only:</strong> use fictional data. Nothing is submitted or saved.</p><form method="post" autocomplete="off" class="contact-form" onsubmit="return false;"><label for="name">Name *</label><input id="name" name="name" type="text" required><label for="email">Email *</label><input id="email" name="email" type="email" required><label for="service">Service Needed</label><select id="service" name="service"><option>Security Assessment</option><option>Training</option><option>Incident Response Plan</option></select><label for="message">Message</label><textarea id="message" name="message" rows="5"></textarea><button type="submit">Submit</button></form><p><strong>Note:</strong> This is a student project website and does not send real messages.</p></main>
 <footer class="site-footer"><div class="container"><p>&copy; 2026 EagleShield Cybersecurity. Project #3 by Michael McShane. Version 1.0.</p></div></footer>
 </body>
 </html>

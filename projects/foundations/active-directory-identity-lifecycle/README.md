@@ -29,3 +29,9 @@ The original ADUC and PowerShell records show the complete joiner/mover/leaver s
 - [PowerShell checks of Operations-to-Finance transition.](evidence/role-transition.jpg)
 - [Finance department shown in ADUC.](evidence/department-change.jpg)
 - [Disabled test account and final Domain Users membership; namespace masked.](evidence/deprovisioned-user.jpg)
+
+## Next acceptance check (proposed)
+
+In an isolated domain, grant a fictional role access to a test share; test that role change and leaver disablement deny the intended new sessions. Assess session/token lifetime separately.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

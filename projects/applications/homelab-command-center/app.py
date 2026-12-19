@@ -1,9 +1,14 @@
 """HomeLab Command Center — local desktop inventory. Python 3.10+, standard library."""
 from pathlib import Path
-import sqlite3, tkinter as tk
-from tkinter import ttk, messagebox
+import sqlite3
+try:
+    import tkinter as tk
+    from tkinter import ttk, messagebox
+except ImportError:  # Database tests also run on headless Python installations.
+    tk = ttk = messagebox = None
 from datetime import datetime
 import argparse
+import math
 BASE = Path(__file__).resolve().parent
 TABLES = ['operating_systems','vlans','physical_hosts','virtual_machines','lab_users','services','vm_services','host_services','backups','maintenance_records']
 VIEWS = {'VM inventory':'vw_vm_inventory','Physical hosts':'vw_host_inventory','VM services':'vw_vm_services','Host services':'vw_host_services','Backup history':'vw_backup_health','Maintenance':'vw_maintenance_history','VLAN utilization':'vw_vlan_utilization','Host / VM detail':'vw_vm_inventory'}
@@ -11,11 +16,28 @@ FILTERS = {'VM inventory':('VM status','vm_status'), 'VM services':('Service nam
 ENUMS = {'operational_status':['Online','Offline','Maintenance','Retired'],'vm_status':['Running','Stopped','Paused','Offline','Maintenance','Retired'],'access_role':['Administrator','Operator','Read Only'],'account_status':['Active','Disabled'],'transport_protocol':['TCP','UDP'],'service_status':['Running','Stopped'],'backup_type':['Full','Incremental'],'backup_status':['Success','Failed'],'outcome':['Completed','Pending','Failed']}
 
 def connect(path):
-    path = Path(path); path.parent.mkdir(parents=True,exist_ok=True)
-    db = sqlite3.connect(path); db.row_factory = sqlite3.Row; db.execute('PRAGMA foreign_keys=ON')
-    if not db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='operating_systems'").fetchone():
-        db.executescript((BASE/'sql/sqlite_create_seed_reports.sql').read_text(encoding='utf-8'))
-    return db
+    """Open only an inventory database; initialize a new database atomically."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    db = sqlite3.connect(path)
+    try:
+        db.row_factory = sqlite3.Row
+        db.execute('PRAGMA foreign_keys=ON')
+        objects = {(r['type'], r['name']) for r in db.execute(
+            "SELECT type, name FROM sqlite_master WHERE type IN ('table', 'view') "
+            "AND name NOT LIKE 'sqlite_%'")}
+        if not objects:
+            seed = (BASE / 'sql/sqlite_create_seed_reports.sql').read_text(encoding='utf-8')
+            db.executescript('BEGIN IMMEDIATE;\n' + seed + '\nCOMMIT;')
+        else:
+            required = {('table', t) for t in TABLES} | {('view', v) for v in VIEWS.values()}
+            if not required.issubset(objects):
+                raise ValueError('Database does not contain the expected inventory schema')
+        return db
+    except Exception:
+        db.rollback()
+        db.close()
+        raise
 
 def columns(db, table):
     if table not in TABLES: raise ValueError('Invalid table')
@@ -27,7 +49,11 @@ def convert(value, col):
         if col['notnull'] or col['pk']: raise ValueError(f"{col['name']} is required")
         return None
     if typ.startswith('INT'): return int(val)
-    if typ.startswith('DECIMAL'): return float(val)
+    if typ.startswith('DECIMAL'):
+        number = float(val)
+        if not math.isfinite(number):
+            raise ValueError(f"{col['name']} must be a finite number")
+        return number
     if typ.startswith('VARCHAR'):
         maxlen=int(typ.split('(')[1].split(')')[0])
         if len(val)>maxlen: raise ValueError(f"{col['name']} must be at most {maxlen} characters")
@@ -43,7 +69,8 @@ def save_record(db, table, values, old=None):
         else:
             if any(parsed[names.index(k)]!=old[k] for k in pks): raise ValueError('Primary keys cannot be changed')
             editable=[n for n in names if n not in pks]
-            db.execute(f"UPDATE {table} SET {','.join(n+'=?' for n in editable)} WHERE {' AND '.join(k+'=?' for k in pks)}",[parsed[names.index(n)] for n in editable]+[old[k] for k in pks])
+            cur = db.execute(f"UPDATE {table} SET {','.join(n+'=?' for n in editable)} WHERE {' AND '.join(k+'=?' for k in pks)}",[parsed[names.index(n)] for n in editable]+[old[k] for k in pks])
+            if cur.rowcount != 1: raise ValueError('Record no longer exists')
 
 def delete_record(db, table, row):
     keys=[c['name'] for c in columns(db,table) if c['pk']]
@@ -135,4 +162,18 @@ class App:
         ttk.Button(frame,text='Save record',command=commit).grid(row=len(vars)+2,column=1,sticky='e'); ttk.Button(frame,text='Cancel',command=dlg.destroy).grid(row=len(vars)+2,column=0,sticky='w')
 
 if __name__=='__main__':
-    parser=argparse.ArgumentParser(); parser.add_argument('--db',type=Path,default=BASE/'data/homelab.sqlite3'); args=parser.parse_args(); db=connect(args.db); root=tk.Tk(); App(root,db); root.mainloop(); db.close()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--db', type=Path, default=BASE/'data/homelab.sqlite3')
+    args = parser.parse_args()
+    if tk is None:
+        parser.exit(1, 'Tkinter is required to launch the desktop interface.\n')
+    try:
+        db = connect(args.db)
+    except (OSError, ValueError, sqlite3.Error) as exc:
+        parser.exit(1, f'Unable to open inventory database: {exc}\n')
+    try:
+        root = tk.Tk()
+        App(root, db)
+        root.mainloop()
+    finally:
+        db.close()

@@ -17,3 +17,9 @@ Analyze the consequences of trusting third-party software distribution and ident
 - [GAO report GAO-22-104746](https://www.gao.gov/products/gao-22-104746)
 
 This is a retrospective synthesis, not reproduction of exploit steps or an original investigation. It does not claim monitoring systems were installed or vendor controls independently tested.
+
+## Next acceptance check (proposed)
+
+Use a disposable application with pinned dependencies to document the inventory, review an update, test regressions and verify a rollback. Do not claim this recreates the historical incident.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

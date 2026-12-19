@@ -15,3 +15,9 @@ Two fictional scenarios illustrate unauthorized continued access following offbo
 
 ## Outcome and limits
 The work is an academic analysis and recommended controls, not an actual breach, legal finding, or deployed compliance program. Applicable obligations depend on jurisdiction, data type and facts; qualified counsel/compliance personnel determine requirements.
+
+## Next acceptance check (proposed)
+
+Run the fictional scenario with an explicit event timeline, decision owner and escalation checkpoints; record which proposed controls were tested and which remain recommendations.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

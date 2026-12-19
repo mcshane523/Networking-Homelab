@@ -43,6 +43,33 @@ def main():
         try: delete_record(db,'services',db.execute('SELECT * FROM services WHERE service_id=1').fetchone())
         except sqlite3.IntegrityError: print('PASS referenced service deletion rejected')
         else: raise AssertionError('Referenced service deleted')
+        # Negative application boundary tests use only disposable data.
+        for name in ("NaN", "Infinity", "-Infinity"):
+            from app import convert
+            try: convert(name, {'name':'memory_gb','type':'DECIMAL(6,1)','notnull':1,'pk':0})
+            except ValueError: pass
+            else: raise AssertionError('Nonfinite number accepted')
+        print('PASS nonfinite decimal input rejected')
+        try: save_record(db,'services',{'service_id':'99','service_name':'Test service','description':'Stale update'},row)
+        except ValueError: pass
+        else: raise AssertionError('Stale update accepted')
+        print('PASS stale record update rejected')
+        payload = "DNS' OR 1=1 --"
+        assert report_rows(db,'VM services',payload).fetchall() == []
+        print('PASS SQL-like filter treated as literal')
+        try: save_record(db,'services; DROP TABLE services',{})
+        except ValueError: pass
+        else: raise AssertionError('Untrusted table accepted')
+        print('PASS unknown SQL identifier rejected')
         assert db.execute('PRAGMA integrity_check').fetchone()[0]=='ok'; print('PASS integrity check'); db.close()
+        unrelated = Path(td)/'unrelated.sqlite3'
+        with sqlite3.connect(unrelated) as other:
+            other.execute('CREATE TABLE unrelated (id INT)')
+        try: connect(unrelated)
+        except ValueError: pass
+        else: raise AssertionError('Unrelated database accepted')
+        with sqlite3.connect(unrelated) as other:
+            assert other.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall()==[('unrelated',)]
+        print('PASS unrelated database rejected without schema changes')
     print('ALL TESTS PASSED')
 if __name__=='__main__': main()

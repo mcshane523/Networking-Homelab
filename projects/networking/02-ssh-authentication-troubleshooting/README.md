@@ -38,9 +38,15 @@ No brute-force simulation, internet-exposed SSH, or secret material is included.
 
 ## Reproducibility and security
 
-Screenshots are selected original captures, cropped or irreversibly masked where necessary. Real network identifiers, credentials, and secret material are omitted. Example configurations, where included, are reconstructed and use documentation-only addresses or placeholders; adapt and test locally rather than importing blindly. No actual firewall backup is distributed.
+Historical evidence and reconstructed examples follow the [security and disclosure policy](../../../SECURITY.md). Adapt examples in an authorized test environment; no live configuration backup is distributed.
 
 ## References
 
 - [Netgate documentation](https://docs.netgate.com/pfsense/en/latest/)
 - [OpenSSH manual](https://man.openbsd.org/ssh)
+
+## Next acceptance check (proposed)
+
+From an authorized management client, confirm a correct key works and an unauthorized key is rejected without changing SSHGuard or opening WAN SSH. Verify the host fingerprint out of band. See the [diagnostic runbook](diagnostic-runbook.md).
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

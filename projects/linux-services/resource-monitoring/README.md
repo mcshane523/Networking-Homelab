@@ -22,9 +22,13 @@ Sample resources across active workload periods, measure client-to-server latenc
 
 ![02 guest memory and swap snapshot](evidence/02_guest_memory_and_swap_snapshot.png)
 
-[Return to portfolio](../../../README.md)
-
 
 ## Additional evidence (historical, public-safe excerpts)
 
 - [Observed workload process CPU and memory snapshot.](evidence/process-utilization.jpg)
+
+## Next acceptance check (proposed)
+
+Capture repeated CPU, memory and network measurements during an observed lag interval; compare against an idle baseline and record sampling cadence before sizing changes.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

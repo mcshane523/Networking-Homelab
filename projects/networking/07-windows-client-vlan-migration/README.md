@@ -34,9 +34,15 @@ A fresh uncached DNS lookup after the final cache flush, explicit GPO refresh, i
 
 ## Reproducibility and security
 
-Screenshots are selected original captures, cropped or irreversibly masked where necessary. Real network identifiers, credentials, and secret material are omitted. Example configurations, where included, are reconstructed and use documentation-only addresses or placeholders; adapt and test locally rather than importing blindly. No actual firewall backup is distributed.
+Historical evidence and reconstructed examples follow the [security and disclosure policy](../../../SECURITY.md). Adapt examples in an authorized test environment; no live configuration backup is distributed.
 
 ## References
 
 - [Microsoft secure channel](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/test-computersecurechannel)
 - [DNS client recommendations](https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/best-practices-for-dns-client-settings)
+
+## Next acceptance check (proposed)
+
+Run the [read-only verification script](validate-client.ps1) following a reboot; verify DNS and the secure channel, then test a fresh management connection from an approved source. Restore the former NIC configuration if needed.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
