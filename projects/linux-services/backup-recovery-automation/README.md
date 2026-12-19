@@ -20,3 +20,8 @@ Graceful save/shutdown and the world data directory were observed. Timer registr
 Perform a non-destructive restore into an isolated location, validate ownership and data integrity, test service recovery, and maintain an off-host backup copy. Avoid destructive retention before a replacement archive is validated. No live paths, secrets or original scripts are published here.
 
 [Return to portfolio](../../../README.md)
+
+
+## Additional evidence (historical, public-safe excerpts)
+
+- [Journal showing graceful save/shutdown; prompt cropped.](evidence/graceful-stop.jpg)

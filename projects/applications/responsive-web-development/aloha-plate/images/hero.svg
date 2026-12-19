@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+<title id="title">Aloha Plate Restaurant Hero Image</title>
+<desc id="desc">A warm sunset restaurant scene with tropical food plates and palm trees.</desc>
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ffb36b"/><stop offset="0.6" stop-color="#f76f53"/><stop offset="1" stop-color="#24445b"/></linearGradient></defs>
+<rect width="1200" height="600" fill="url(#g)"/>
+<circle cx="930" cy="130" r="75" fill="#ffe7a4" opacity=".95"/>
+<path d="M0 430 C180 350 310 510 520 425 C750 330 940 480 1200 380 L1200 600 L0 600Z" fill="#153142" opacity=".85"/>
+<path d="M130 420 q40-95 80 0" fill="none" stroke="#162c3a" stroke-width="18" stroke-linecap="round"/>
+<path d="M210 330 c-80-30-110-15-150 35 55 10 95 4 150-35Z" fill="#1f6650"/>
+<path d="M210 330 c40-90 85-105 155-85-42 45-80 70-155 85Z" fill="#2c8b67"/>
+<ellipse cx="440" cy="430" rx="160" ry="42" fill="#fff6e6"/>
+<ellipse cx="440" cy="425" rx="120" ry="27" fill="#c94b35"/>
+<ellipse cx="690" cy="440" rx="160" ry="42" fill="#fff6e6"/>
+<ellipse cx="690" cy="435" rx="112" ry="27" fill="#f5b251"/>
+<circle cx="640" cy="425" r="13" fill="#2c8b67"/><circle cx="705" cy="420" r="13" fill="#2c8b67"/><circle cx="745" cy="435" r="13" fill="#2c8b67"/>
+<text x="70" y="130" font-family="Arial, sans-serif" font-size="64" fill="#fff6e6" font-weight="700">Aloha Plate</text>
+<text x="74" y="190" font-family="Arial, sans-serif" font-size="28" fill="#fff6e6">Fresh island food, family tables, local flavor.</text>
+</svg>

@@ -29,3 +29,10 @@ Two nodes on local storage are not evidence of high availability. Shared storage
 ![25 dns resolution validation](evidence/25_dns_resolution_validation.jpg)
 
 [Return to portfolio](../../../README.md)
+
+
+## Additional evidence (historical, public-safe excerpts)
+
+- [Managed switch link speeds and packet counters.](evidence/switch-link-statistics.jpg)
+- [Historical peer ping: all four packets returned; address already masked.](evidence/cluster-peer-connectivity.jpg)
+- [WAN DHCP status, addressing masked.](evidence/wan-dhcp-status.jpg)

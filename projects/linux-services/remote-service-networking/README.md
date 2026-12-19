@@ -21,3 +21,8 @@ No external scanner or continuous availability measurement is claimed.
 ![04 valheim udp sockets listening](evidence/04_valheim_udp_sockets_listening.png)
 
 [Return to portfolio](../../../README.md)
+
+
+## Additional evidence (historical, public-safe excerpts)
+
+- [Historical local connectivity test with zero lost packets.](evidence/ping-validation.jpg)

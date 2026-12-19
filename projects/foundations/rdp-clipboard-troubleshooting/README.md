@@ -21,3 +21,11 @@ No Internet-facing RDP is part of this project. See also [RDP listener recovery]
 ![15 clipboard test success](evidence/15_clipboard_test_success.png)
 
 [Return to portfolio](../../../README.md)
+
+
+## Additional evidence (historical, public-safe excerpts)
+
+- [Signed VirtIO serial driver installation prompt.](evidence/virtio-serial-driver.jpg)
+- [Hypervisor clipboard configuration.](evidence/vnc-clipboard-option.jpg)
+- [Remote Desktop enabled with NLA required.](evidence/rdp-nla.jpg)
+- [RDP local clipboard redirection enabled.](evidence/rdp-clipboard.jpg)

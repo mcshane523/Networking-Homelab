@@ -1,0 +1,21 @@
+# Cisco IOS routing and switching practice
+
+**Simulator practice · recorded CLI troubleshooting · illustrative reference**
+
+## Scenario
+Practice IPv4 routing between two routers and attached networks while learning CCNA-level IOS modes, connected routes, OSPF configuration and Layer 2 fundamentals.
+
+The session records show a connected-route inspection on a simulated router. An OSPF `network … area 0` statement failed at the privileged EXEC prompt, which is not the configuration context for this command. The troubleshooting lesson was to enter global configuration and the OSPF router process before issuing network statements.
+
+## Reproduction plan
+Use an isolated simulator with fictional documentation networks:
+```mermaid
+flowchart LR
+  A[LAN A 192.0.2.0/24] --- RA[Router A]
+  RA ---|203.0.113.0/30| RB[Router B]
+  RB --- B[LAN B 198.51.100.0/24]
+```
+Configure interface addresses appropriate to the simulator. Verify interface status and connected routes first, then configure the selected OSPF process using matching area and subnet wildcard masks. Consult [IOS command reference](ios-practice.md) for the original learning-oriented checklist.
+
+## Scope
+Connected route inspection and the incorrect CLI mode were observed. The example addresses and commands are a fresh reference, not exported configuration. A successful OSPF adjacency, learned route, STP root election, convergence timing, and cross-LAN ping are not claimed as verified.

@@ -44,3 +44,10 @@ Tests use temporary databases and cover seed counts, joins, foreign keys, compos
 The local UI is not an authenticated multi-user CMDB. All credentials, real network addresses, actual database files, raw screenshots, and school submission bundles are excluded. The originally planned MySQL/web backend is not represented as completed.
 
 [Return to portfolio](../../../README.md)
+
+
+## Additional evidence (historical, public-safe excerpts)
+
+- [Create a synthetic service record, original application UI.](evidence/add-test-service.jpg)
+- [Edit the synthetic record, original application UI.](evidence/edit-test-service.jpg)
+- [Historical application test run, title bar excluded.](evidence/windows-test-results.jpg)

@@ -23,3 +23,8 @@ Sample resources across active workload periods, measure client-to-server latenc
 ![02 guest memory and swap snapshot](evidence/02_guest_memory_and_swap_snapshot.png)
 
 [Return to portfolio](../../../README.md)
+
+
+## Additional evidence (historical, public-safe excerpts)
+
+- [Observed workload process CPU and memory snapshot.](evidence/process-utilization.jpg)

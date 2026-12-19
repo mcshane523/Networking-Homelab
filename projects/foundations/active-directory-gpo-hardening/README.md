@@ -34,3 +34,19 @@ This is an isolated workstation baseline; no claim of full CIS benchmark complia
 ![18 firewall validation](evidence/18_firewall_validation.jpg)
 
 [Return to portfolio](../../../README.md)
+
+
+## Additional evidence (historical, public-safe excerpts)
+
+- [Policy linked to workstation OU.](evidence/gpo-scope.jpg)
+- [Firewall enabled; default inbound block.](evidence/firewall-profile.jpg)
+- [Logging for dropped and successful connections.](evidence/firewall-logging.jpg)
+- [Success and failure logon auditing selected.](evidence/audit-logon.jpg)
+- [Process creation auditing selected.](evidence/audit-process.jpg)
+- [Guest account disabled.](evidence/guest-account.jpg)
+- [Anonymous account enumeration restricted.](evidence/anonymous-enumeration.jpg)
+- [Client SMB signing configured.](evidence/smb-client-signing.jpg)
+- [Server SMB signing configured.](evidence/smb-server-signing.jpg)
+- [900-second inactivity limit.](evidence/idle-lock.jpg)
+- [Computer policy update succeeded.](evidence/policy-refresh.jpg)
+- [Domain-authenticated network profile.](evidence/domain-profile.jpg)

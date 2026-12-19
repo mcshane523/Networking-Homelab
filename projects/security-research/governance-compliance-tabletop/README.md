@@ -1,0 +1,17 @@
+# Cyber governance, access revocation & breach-response tabletop
+
+**Academic scenario analysis · fictional organizations and incidents**
+
+Two fictional scenarios illustrate unauthorized continued access following offboarding and delayed detection/escalation after a healthcare account compromise. The accompanying guided training covered cybersecurity governance and regulation.
+
+## Findings and recommended control design
+| Risk | Proposed control | Evidence of effectiveness |
+|---|---|---|
+| Former staff retain access | HR/IT termination workflow and identity-owner review | Disablement record, group review, token/session revocation check |
+| Excessive privilege | Role-based access, least privilege and regular recertification | Approved role assignments and review history |
+| Delayed detection | Centralized audit logging and alert ownership | Detection and acknowledgement tests |
+| Evidence mishandling | Restricted evidence store, acquisition log and chain of custody | Documented integrity and custody checks |
+| Delayed notification | Escalation matrix and qualified legal/compliance review | Tabletop decision timeline and approved notification record |
+
+## Outcome and limits
+The work is an academic analysis and recommended controls, not an actual breach, legal finding, or deployed compliance program. Applicable obligations depend on jurisdiction, data type and facts; qualified counsel/compliance personnel determine requirements.

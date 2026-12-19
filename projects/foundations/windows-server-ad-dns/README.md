@@ -32,3 +32,8 @@ This is single-controller lab validation, not a multi-site AD replication, produ
 ![15 dcdiag passed](evidence/15_dcdiag_passed.jpg)
 
 [Return to portfolio](../../../README.md)
+
+
+## Additional evidence (historical, public-safe excerpts)
+
+- [PowerShell group classification output; generic lab groups.](evidence/group-verification.jpg)

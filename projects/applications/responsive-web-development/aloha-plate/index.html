@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Michael McShane">
+  <meta name="date" content="2026-06-18">
+  <meta name="version" content="1.0">
+  <meta name="description" content="Aloha Plate restaurant website for CSCI 2761 Project 4.">
+  <title>Aloha Plate | Home</title>
+  <link rel="stylesheet" href="styles.css">
+<style>
+/*
+Author: Michael McShane
+Date: June 18, 2026
+Project: Project #4 responsive HTML5/CSS website
+Version: 1.0
+Description: Multi-page restaurant website with responsive layout, forms, table, validation controls, and referenced images.
+*/
+:root{--green:#1d5d50;--orange:#f76f53;--cream:#fff6e6;--dark:#18313f;--gold:#f4c75f;--light:#fbfaf7;--shadow:0 8px 24px rgba(24,49,63,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;line-height:1.6;color:var(--dark);background:var(--light)}a{color:inherit}img{max-width:100%;height:auto}.site-header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:4px solid var(--gold);box-shadow:0 4px 14px rgba(0,0,0,.08)}.nav-wrap{max-width:1100px;margin:auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:18px}.logo{width:190px}.nav-links{display:flex;gap:8px;flex-wrap:wrap}.nav-links a{text-decoration:none;font-weight:bold;padding:10px 14px;border-radius:999px}.nav-links a:hover,.nav-links a.active{background:var(--green);color:var(--cream)}.hero{background:linear-gradient(rgba(24,49,63,.25),rgba(24,49,63,.25)),url('images/hero.svg') center/cover no-repeat;min-height:430px;display:grid;place-items:center;text-align:center;color:#fff;padding:70px 20px}.hero-card{background:rgba(24,49,63,.78);padding:28px;border-radius:22px;max-width:780px;box-shadow:var(--shadow)}.hero h1{font-size:clamp(2.1rem,5vw,4.5rem);line-height:1;margin:0 0 14px}.tagline{font-size:1.25rem}.btn{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:bold;padding:12px 20px;border-radius:10px;margin-top:12px;border:0;cursor:pointer}.btn:hover{filter:brightness(.92)}main{max-width:1100px;margin:auto;padding:38px 18px}.section{margin-bottom:42px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;border-radius:18px;padding:22px;box-shadow:var(--shadow);border-top:6px solid var(--green)}.card h3{margin-top:0}.highlight{background:var(--cream);border-left:7px solid var(--orange);padding:20px;border-radius:10px}.under{text-decoration:underline}.menu-table{width:100%;border-collapse:collapse;background:#fff;box-shadow:var(--shadow);border-radius:14px;overflow:hidden}.menu-table th,.menu-table td{padding:14px;text-align:left;border-bottom:1px solid #eee}.menu-table th{background:var(--green);color:var(--cream)}.menu-table tr:nth-child(even){background:#fffaf2}.form-panel{background:#fff;padding:26px;border-radius:18px;box-shadow:var(--shadow)}fieldset{border:2px solid #dde7e3;border-radius:14px;margin:0 0 20px;padding:16px}legend{font-weight:bold;color:var(--green);padding:0 8px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}label{font-weight:bold;display:block;margin-bottom:5px}input,select,textarea{width:100%;padding:12px;border:2px solid #cfdad6;border-radius:10px;font:inherit}input:focus,select:focus,textarea:focus{outline:3px solid rgba(244,199,95,.55);border-color:var(--green)}.choice label{display:inline;font-weight:normal;margin-right:14px}.checkline{display:flex;gap:8px;align-items:flex-start;margin:7px 0}.checkline input{width:auto;margin-top:5px}.site-footer{background:var(--dark);color:var(--cream);text-align:center;padding:28px 18px;margin-top:30px}.footer-links{margin-top:6px}.footer-links a{margin:0 8px;color:var(--cream)}.blueprint{background:#fff;border:3px dashed var(--green);border-radius:18px;padding:18px}.wire{display:grid;gap:10px}.wire div{border:2px solid var(--dark);border-radius:10px;padding:12px;text-align:center;background:#fffaf2}.wire-main{display:grid;grid-template-columns:2fr 1fr;gap:10px}.meta{font-size:.95rem;color:#456}.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:10px;z-index:99}@media(max-width:760px){.nav-wrap{align-items:flex-start;flex-direction:column}.nav-links{width:100%}.nav-links a{flex:1;text-align:center}.grid,.form-grid,.wire-main{grid-template-columns:1fr}.hero{min-height:360px}.menu-table{font-size:.93rem}}
+
+</style></head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html"><img class="logo" src="images/logo.png" alt="Aloha Plate logo"></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a><a href="menu.html">Menu</a><a href="reservations.html">Reservations</a><a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<section class="hero">
+  <div class="hero-card">
+    <h1>Aloha Plate</h1>
+    <p class="tagline"><strong>Fresh island food</strong>, local flavor, and family-style hospitality in a fictional island community.</p>
+    <a class="btn" href="reservations.html">Reserve a Table</a>
+  </div>
+</section>
+<main id="main">
+  <section class="section">
+    <p class="meta"><strong>Author:</strong> Michael McShane | <strong>Date:</strong> June 18, 2026 | <strong>Version:</strong> 1.0 | <strong>Description:</strong> Responsive restaurant website with HTML5, CSS, tables, forms, validation, and referenced images.</p>
+    <h2>Island Comfort Food</h2>
+    <p>Aloha Plate is a fictional restaurant website created for Project #4. The site uses <b>HTML5 structure</b>, responsive CSS, referenced images, a data table, and a working form layout with validation fields.</p>
+    <p>Guests can explore menu favorites, learn about the brand, and submit a reservation request. The design includes <i>warm tropical colors</i>, readable fonts, and a flexible layout that works on phones, tablets, and desktop screens.</p>
+  </section>
+  <section class="section grid">
+    <article class="card"><h3>Local Plates</h3><p>Fresh meals inspired by the flavors of Hawaiʻi, with grilled meats, rice, salad, and island sauces.</p></article>
+    <article class="card"><h3>Family Friendly</h3><p>Comfortable seating, relaxed service, and options for kids, groups, and quick lunches.</p></article>
+    <article class="card"><h3>Easy Reservations</h3><p>Use the reservation page to choose a date, time, party size, dining style, and special requests.</p></article>
+  </section>
+  <section class="section highlight"><h2>Project Features</h2><p>This website includes <span class="under">headers, footer, title, body content, three or more headings, two paragraphs, selected font styling, italic, bold, underline, responsive design, tables, forms, radio buttons, check boxes, dropdowns, email, phone, date validation, and images.</span></p></section>
+</main>
+<footer class="site-footer"><p>&copy; 2026 Aloha Plate. Project #4 website for CSCI 2761.</p><div class="footer-links"><a href="menu.html">Menu</a><a href="reservations.html">Reservations</a><a href="about.html">About</a></div></footer>
+</body>
+</html>

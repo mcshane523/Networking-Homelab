@@ -34,7 +34,7 @@ flowchart TD
 
 Historical lab topology, not a live inventory. Addresses and identifying details are intentionally omitted. For boundary details see the [capstone](projects/networking/10-enterprise-homelab-capstone/README.md) and [acceptance tests](projects/networking/10-enterprise-homelab-capstone/acceptance-tests.md).
 
-## Project index · 22 case studies
+## Project index · 32 documented cases
 
 ### Networking & security
 
@@ -78,6 +78,25 @@ Historical lab topology, not a live inventory. Addresses and identifying details
 |---|---|---|
 | [HomeLab Command Center](projects/applications/homelab-command-center/README.md) | Python, Tkinter, SQLite, relational design & automated tests | Working desktop application; database tests included |
 
+
+### Additional infrastructure and training cases
+
+| Project | Focus | Observed result / scope |
+|---|---|---|
+| [Active Directory identity lifecycle](projects/foundations/active-directory-identity-lifecycle/README.md) | Joiner/mover/leaver, role groups and deprovisioning | Disabled test identity; role revoked |
+| [Cisco IOS routing and switching practice](projects/networking/cisco-routing-switching-practice/README.md) | Connected routes, OSPF mode and verification | CLI troubleshooting; full convergence unverified |
+| [Linux performance and log analysis](projects/linux-services/linux-performance-log-analysis/README.md) | Resource monitoring and OS logs | Point-in-time monitoring captured |
+| [Linux archive and restore](projects/linux-services/linux-archive-restore-validation/README.md) | Tar archives and file-level recovery | Four test files restored |
+| [Server hardening and monitoring plan](projects/security-research/server-hardening-monitoring-plan/README.md) | Baselines, least privilege, logging, recovery | Academic design; deployment not claimed |
+| [Digital forensics and incident response](projects/security-research/digital-forensics-incident-response/README.md) | Evidence handling, legal and ethical considerations | Guided learning rooms completed |
+| [Cyber governance and compliance tabletop](projects/security-research/governance-compliance-tabletop/README.md) | Access revocation and breach escalation | Fictional academic scenarios |
+| [Software supply-chain security](projects/security-research/software-supply-chain-risk/README.md) | Third-party trust and defensive controls | Historical research case study |
+| [Passive reconnaissance methodology](projects/security-research/passive-reconnaissance-methodology/README.md) | DNS and registration records | Academic practice; target details excluded |
+| [Responsive web development](projects/applications/responsive-web-development/README.md) | Three responsive HTML/CSS prototypes | Local static demos; no backend |
+
+### Operations reference
+
+[Infrastructure incident triage playbook](docs/infrastructure-incident-triage.md) — generic, newly written operational guidance using independent lab examples, not an employer/customer case study.
 
 ## How to evaluate the work
 
