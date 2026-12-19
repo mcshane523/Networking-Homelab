@@ -38,8 +38,14 @@ Do not disable NLA or open RDP to the internet. No root-cause assertion beyond o
 
 ## Reproducibility and security
 
-Screenshots are selected original captures, cropped or irreversibly masked where necessary. Real network identifiers, credentials, and secret material are omitted. Example configurations, where included, are reconstructed and use documentation-only addresses or placeholders; adapt and test locally rather than importing blindly. No actual firewall backup is distributed.
+Historical evidence and reconstructed examples follow the [security and disclosure policy](../../../SECURITY.md). Adapt examples in an authorized test environment; no live configuration backup is distributed.
 
 ## References
 
 - [Microsoft RDP troubleshooting](https://learn.microsoft.com/en-us/troubleshoot/windows-server/remote/remote-desktop-cannot-connect-remote-computer)
+
+## Next acceptance check (proposed)
+
+Capture listener and service state with the [read-only diagnostics](diagnostic-commands.ps1) before another intervention; test an approved source and denied source. Preserve NLA and console recovery.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

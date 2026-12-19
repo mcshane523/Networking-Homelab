@@ -14,4 +14,10 @@ Three static website projects demonstrate increasingly sophisticated semantic HT
 From this directory run `python -m http.server 8000 --bind 127.0.0.1` and open the desired subdirectory in a browser.
 
 ## Security and scope
-These are frontend prototypes, not secure production services. No authentication, server-side validation, contact delivery, reservations, persistent storage or backend is implemented. Forms are prevented from submitting, and only fictional placeholder content should be entered. Original academic papers, institutional metadata and unrelated assets are excluded.
+These are frontend prototypes, not secure production services. No authentication, server-side validation, contact delivery, reservations, persistent storage or backend is implemented. Forms use a JavaScript submission guard and an explicit Content Security Policy `form-action 'none'`, plus POST instead of the default GET to avoid URL query exposure. Only fictional placeholder content should be entered. Browser enforcement remains an acceptance check; the source policy is verified by the repository checker. Original academic papers, institutional metadata and unrelated assets are excluded.
+
+## Next acceptance check (proposed)
+
+Check keyboard-only navigation, responsive widths, and browser console errors; attempt a dummy submission with scripts disabled to verify that no form data is transmitted.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

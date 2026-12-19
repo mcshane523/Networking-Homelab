@@ -33,8 +33,6 @@ This is an isolated workstation baseline; no claim of full CIS benchmark complia
 
 ![18 firewall validation](evidence/18_firewall_validation.jpg)
 
-[Return to portfolio](../../../README.md)
-
 
 ## Additional evidence (historical, public-safe excerpts)
 
@@ -50,3 +48,9 @@ This is an isolated workstation baseline; no claim of full CIS benchmark complia
 - [900-second inactivity limit.](evidence/idle-lock.jpg)
 - [Computer policy update succeeded.](evidence/policy-refresh.jpg)
 - [Domain-authenticated network profile.](evidence/domain-profile.jpg)
+
+## Next acceptance check (proposed)
+
+Check resultant policy on a test workstation, generate one benign audited event, and test SMB signing against an authorized share. Retain a test OU and unlink the new GPO if login or access is affected.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

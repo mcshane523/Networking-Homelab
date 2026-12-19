@@ -39,9 +39,15 @@ The reboot verification preceded old NIC disconnection. A post-disconnect reboot
 
 ## Reproducibility and security
 
-Screenshots are selected original captures, cropped or irreversibly masked where necessary. Real network identifiers, credentials, and secret material are omitted. Example configurations, where included, are reconstructed and use documentation-only addresses or placeholders; adapt and test locally rather than importing blindly. No actual firewall backup is distributed.
+Historical evidence and reconstructed examples follow the [security and disclosure policy](../../../SECURITY.md). Adapt examples in an authorized test environment; no live configuration backup is distributed.
 
 ## References
 
 - [Netplan examples](https://netplan.readthedocs.io/en/latest/examples/)
 - [Netplan trial configuration](https://netplan.readthedocs.io/en/latest/netplan-try/)
+
+## Next acceptance check (proposed)
+
+Test the intended IPv4 and DNS paths from the guest and the approved administrator client after reconnect and reboot; maintain console recovery. See the [Netplan example](90-servers-vlan.example.yaml) and [validation checklist](validation.md).
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

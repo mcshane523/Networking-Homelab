@@ -31,3 +31,13 @@ Each named networking case is part of a shared implementation initiative. Founda
 IPv6 routing and security; same-VLAN microsegmentation; scoped management allowlists; AD-aware backup/restore; independent recovery drill; off-host backup; controlled service updates; monitoring trends, not snapshots. Security add-ons such as Suricata, pfBlockerNG, WireGuard, ntopng and arpwatch were discussed but not documented as installed.
 
 No employer or customer records are included. The original private materials remain with the owner.
+
+## Repository maintenance validation (2026-12-18)
+
+- All 32 project READMEs inspected and indexed; project-specific future acceptance checks added without representing them as completed.
+- Repository offline reference, HTML ID/label, targeted credential-pattern and static form-policy checks passed; three guardrail unit tests passed.
+- Python/SQLite tests passed against disposable databases, including new rejection cases for unknown identifiers, nonfinite numbers, stale updates, unrelated schemas and SQL-like filter input.
+- All 81 tracked raster images reviewed as thumbnails and OCR-processed; five evidence images received additional opaque masks or tighter crops. No test result pixels were reconstructed. Historical versions remain in Git history.
+- Browser test launch was unavailable in the local environment; form markup and CSP were checked structurally, not by confirming browser enforcement. Remote workflow status is separate from local validation.
+
+No live networking, directory, Linux service, recovery or security control was retested. External URL reachability and the entire Git history were not scanned. The app uses only Python standard-library modules; Tkinter is optional for the database tests.

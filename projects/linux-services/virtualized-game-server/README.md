@@ -17,10 +17,14 @@ The server identity, world details and current endpoint are omitted from this pu
 
 ![11 qemu guest agent active](evidence/11_qemu_guest_agent_active.png)
 
-[Return to portfolio](../../../README.md)
-
 
 ## Additional evidence (historical, public-safe excerpts)
 
 - [VM storage allocation; lab-specific paths omitted by source crop.](evidence/virtual-disk.jpg)
 - [Guest memory configured to 8 GiB.](evidence/memory-allocation.jpg)
+
+## Next acceptance check (proposed)
+
+Verify start-on-boot and service readiness during a planned host maintenance exercise, then restore a synthetic copy of workload data to a separate VM.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

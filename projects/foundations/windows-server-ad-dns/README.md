@@ -27,13 +27,17 @@ This is single-controller lab validation, not a multi-site AD replication, produ
 
 ## Selected evidence
 
-![14 dns zones](evidence/14_dns_zones.jpg)
+![DNS zone types and AD-integrated flags; domain namespace masked](evidence/14_dns_zones.jpg)
 
-![15 dcdiag passed](evidence/15_dcdiag_passed.jpg)
-
-[Return to portfolio](../../../README.md)
+![Directory partition checks reporting pass; domain-specific output cropped](evidence/15_dcdiag_passed.jpg)
 
 
 ## Additional evidence (historical, public-safe excerpts)
 
 - [PowerShell group classification output; generic lab groups.](evidence/group-verification.jpg)
+
+## Next acceptance check (proposed)
+
+Run full DNS and directory health tests, verify domain join on a disposable client, then perform a documented recovery exercise from a system-state backup in an isolated network.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

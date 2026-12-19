@@ -34,9 +34,15 @@ VLAN membership creates Layer 2 separation but does not itself enforce Layer 3 a
 
 ## Reproducibility and security
 
-Screenshots are selected original captures, cropped or irreversibly masked where necessary. Real network identifiers, credentials, and secret material are omitted. Example configurations, where included, are reconstructed and use documentation-only addresses or placeholders; adapt and test locally rather than importing blindly. No actual firewall backup is distributed.
+Historical evidence and reconstructed examples follow the [security and disclosure policy](../../../SECURITY.md). Adapt examples in an authorized test environment; no live configuration backup is distributed.
 
 ## References
 
 - [Netgate documentation](https://docs.netgate.com/pfsense/en/latest/)
 - [TP-Link support](https://www.tp-link.com/support/)
+
+## Next acceptance check (proposed)
+
+Verify PVID and tagged/untagged membership on each participating port, then test one guest per hypervisor before removing temporary access. Retain local switch access and the previous port configuration. See the [port plan](switch-port-plan.md).
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

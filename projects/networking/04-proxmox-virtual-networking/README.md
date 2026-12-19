@@ -37,8 +37,14 @@ This is a two-node virtual networking design, not a claim of HA, live migration,
 
 ## Reproducibility and security
 
-Screenshots are selected original captures, cropped or irreversibly masked where necessary. Real network identifiers, credentials, and secret material are omitted. Example configurations, where included, are reconstructed and use documentation-only addresses or placeholders; adapt and test locally rather than importing blindly. No actual firewall backup is distributed.
+Historical evidence and reconstructed examples follow the [security and disclosure policy](../../../SECURITY.md). Adapt examples in an authorized test environment; no live configuration backup is distributed.
 
 ## References
 
 - [Proxmox administration guide](https://pve.proxmox.com/pve-docs/)
+
+## Next acceptance check (proposed)
+
+Capture `bridge vlan show` on each host, compare intended tag membership, test management and guest connectivity, and restore the prior bridge configuration from local console if management fails. See the [example bridge fragment](bridge.example.conf).
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

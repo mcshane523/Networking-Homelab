@@ -20,3 +20,9 @@ Completion evidence exists for the guided rooms. These learning records do not d
 
 - [Room title and 100% completion indicator; task details dropped.](evidence/legal-dfir-completion.jpg)
 - [Room title and completion indicator; profile navigation and exercise content excluded.](evidence/intro-forensics-completion.jpg)
+
+## Next acceptance check (proposed)
+
+Practice with a synthetic file set: hash the originals, work on a copy, record acquisition and disposition in a case log, and compare final hashes. No real evidence or third-party files are needed.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

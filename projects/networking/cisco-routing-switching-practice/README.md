@@ -19,3 +19,9 @@ Configure interface addresses appropriate to the simulator. Verify interface sta
 
 ## Scope
 Connected route inspection and the incorrect CLI mode were observed. The example addresses and commands are a fresh reference, not exported configuration. A successful OSPF adjacency, learned route, STP root election, convergence timing, and cross-LAN ping are not claimed as verified.
+
+## Next acceptance check (proposed)
+
+In the isolated simulator, capture OSPF neighbor state, learned routes and a successful cross-LAN ping; disconnect a link in the exercise and record the observed reconvergence separately.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

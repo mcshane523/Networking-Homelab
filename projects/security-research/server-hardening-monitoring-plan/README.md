@@ -23,3 +23,9 @@ Design a repeatable, staged server security baseline with measurable evidence an
 6. Review acceptance results and approve next phase.
 
 The coursework proposed critical-alert acknowledgement and scheduled recovery objectives. These were planning targets, not measured service levels. No tool deployment or production change is claimed.
+
+## Next acceptance check (proposed)
+
+Pilot the proposed baseline on a disposable machine, test access and a benign alert, document approved exceptions and prove rollback before considering rollout.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

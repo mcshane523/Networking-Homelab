@@ -24,11 +24,9 @@ Two nodes on local storage are not evidence of high availability. Shared storage
 
 ## Selected evidence
 
-![15 cluster quorum status](evidence/15_cluster_quorum_status.png)
+![Two-node cluster quorum reported with identifiers masked](evidence/15_cluster_quorum_status.png)
 
-![25 dns resolution validation](evidence/25_dns_resolution_validation.jpg)
-
-[Return to portfolio](../../../README.md)
+![Four IPv4 ping responses to a resolved public hostname](evidence/25_dns_resolution_validation.jpg)
 
 
 ## Additional evidence (historical, public-safe excerpts)
@@ -36,3 +34,9 @@ Two nodes on local storage are not evidence of high availability. Shared storage
 - [Managed switch link speeds and packet counters.](evidence/switch-link-statistics.jpg)
 - [Historical peer ping: all four packets returned; address already masked.](evidence/cluster-peer-connectivity.jpg)
 - [WAN DHCP status, addressing masked.](evidence/wan-dhcp-status.jpg)
+
+## Next acceptance check (proposed)
+
+In a maintenance exercise with recovery access, document quorum behavior and restore a disposable guest from backup. Do not induce failure on a live cluster or infer HA from quorum.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

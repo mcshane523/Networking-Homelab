@@ -20,8 +20,6 @@ No Internet-facing RDP is part of this project. See also [RDP listener recovery]
 
 ![15 clipboard test success](evidence/15_clipboard_test_success.png)
 
-[Return to portfolio](../../../README.md)
-
 
 ## Additional evidence (historical, public-safe excerpts)
 
@@ -29,3 +27,9 @@ No Internet-facing RDP is part of this project. See also [RDP listener recovery]
 - [Hypervisor clipboard configuration.](evidence/vnc-clipboard-option.jpg)
 - [Remote Desktop enabled with NLA required.](evidence/rdp-nla.jpg)
 - [RDP local clipboard redirection enabled.](evidence/rdp-clipboard.jpg)
+
+## Next acceptance check (proposed)
+
+Test approved RDP access with clipboard enabled and disabled on a disposable guest, validate NLA, and retain console access as the rollback path.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

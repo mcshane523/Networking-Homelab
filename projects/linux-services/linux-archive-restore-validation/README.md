@@ -29,3 +29,9 @@ Four files were restored in the documented lab. The original evidence verifies f
 ## Additional evidence (historical, public-safe excerpts)
 
 - [Original listing after extraction; login prompt, hostname and exercise text excluded.](evidence/restored-files.jpg)
+
+## Next acceptance check (proposed)
+
+Capture the exit status of a recursive content comparison or hashes from a new isolated test; retain an original copy and distinguish file recovery from application recovery.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

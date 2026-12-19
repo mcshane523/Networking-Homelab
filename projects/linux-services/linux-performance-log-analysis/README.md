@@ -29,3 +29,9 @@ Use the native logging stack available to the distribution and record timestamps
 ## Additional evidence (historical, public-safe excerpts)
 
 - [Original top output, cropped to the monitoring panel.](evidence/live-resource-snapshot.jpg)
+
+## Next acceptance check (proposed)
+
+Collect repeated resource samples over a defined window and correlate time-bounded system logs against a known workload. Avoid exporting full journal data or changing services on the basis of one sample.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

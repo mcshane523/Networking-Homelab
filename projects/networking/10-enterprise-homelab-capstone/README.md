@@ -34,7 +34,7 @@ This is an enterprise-style lab, not a production deployment or a penetration te
 
 ## Reproducibility and security
 
-Screenshots are selected original captures, cropped or irreversibly masked where necessary. Real network identifiers, credentials, and secret material are omitted. Example configurations, where included, are reconstructed and use documentation-only addresses or placeholders; adapt and test locally rather than importing blindly. No actual firewall backup is distributed.
+Historical evidence and reconstructed examples follow the [security and disclosure policy](../../../SECURITY.md). Adapt examples in an authorized test environment; no live configuration backup is distributed.
 
 ## References
 
@@ -46,3 +46,9 @@ Screenshots are selected original captures, cropped or irreversibly masked where
 ## Architecture diagram
 
 See [logical architecture and example address plan](architecture.md).
+
+## Next acceptance check (proposed)
+
+Use the [acceptance matrix](acceptance-tests.md) to track the remaining assertions: IPv6 policy, same-segment access, management source restrictions and a non-destructive recovery drill. Do not reuse historical results as current measurements.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

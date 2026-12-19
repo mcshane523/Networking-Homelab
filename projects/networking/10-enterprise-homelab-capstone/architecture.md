@@ -23,3 +23,15 @@ Addresses are RFC 5737 documentation examples, not real private network ranges. 
 ## Boundary
 
 New server-originated IPv4 access to management/private networks is blocked except explicit firewall DNS/echo. Management-initiated SSH/RDP is permitted by the existing LAN policy. Same-VLAN guest traffic is not isolated by router rules.
+
+## Trust boundaries and dependencies
+
+| Boundary | Required relationship | Failure or residual risk |
+|---|---|---|
+| WAN → edge | Stateful inbound filtering; any workload forwarding must be specifically authorized | Historic empty-forward table is not current state |
+| Management → guests | Approved administration only; preserve console recovery | Existing management rules are broader than a scoped source allowlist |
+| Server VLAN → management/private | Block new routed IPv4 flows except documented gateway DNS/ICMP | Same-segment traffic and IPv6 require separate controls |
+| Windows client → domain controller | AD-integrated DNS and existing secure channel | DNS and controller availability are shared dependencies |
+| Hypervisor cluster | Management network and quorum | Two nodes are not redundant storage or automatic recovery |
+
+The routed policy applies to new state initiation. Test each boundary from the correct source, with fresh sessions, and record the applicable IP version. Keep an out-of-band recovery path before changing management networking.

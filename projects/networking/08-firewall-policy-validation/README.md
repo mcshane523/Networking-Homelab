@@ -38,10 +38,16 @@ Scope is new routed IPv4 sessions originating on the server VLAN. Management-ini
 
 ## Reproducibility and security
 
-Screenshots are selected original captures, cropped or irreversibly masked where necessary. Real network identifiers, credentials, and secret material are omitted. Example configurations, where included, are reconstructed and use documentation-only addresses or placeholders; adapt and test locally rather than importing blindly. No actual firewall backup is distributed.
+Historical evidence and reconstructed examples follow the [security and disclosure policy](../../../SECURITY.md). Adapt examples in an authorized test environment; no live configuration backup is distributed.
 
 ## References
 
 - [Netgate isolation example](https://docs.netgate.com/pfsense/en/latest/recipes/example-basic-configuration.html)
 - [Aliases](https://docs.netgate.com/pfsense/en/latest/firewall/aliases.html)
 - [Rule configuration](https://docs.netgate.com/pfsense/en/latest/firewall/configure.html)
+
+## Next acceptance check (proposed)
+
+Define the required outbound destinations and test both permitted and denied fresh sessions, including IPv6 separately. Never infer host-to-host isolation from routed firewall evidence. See the [ordered policy](policy.md).
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

@@ -24,6 +24,10 @@ The source shows an active and enabled service. Automated timer registration was
 
 ## Selected evidence
 
-![05 systemd service enabled and active](evidence/05_systemd_service_enabled_and_active.png)
+![Systemd service loaded, enabled and active; custom service title cropped](evidence/05_systemd_service_enabled_and_active.png)
 
-[Return to portfolio](../../../README.md)
+## Next acceptance check (proposed)
+
+Test a planned restart, timer execution and failure outcome on a disposable workload; confirm the original service state and record journal results without service identity or endpoint details.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

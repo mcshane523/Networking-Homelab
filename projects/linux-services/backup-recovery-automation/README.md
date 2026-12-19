@@ -19,9 +19,13 @@ Graceful save/shutdown and the world data directory were observed. Timer registr
 ## Next steps
 Perform a non-destructive restore into an isolated location, validate ownership and data integrity, test service recovery, and maintain an off-host backup copy. Avoid destructive retention before a replacement archive is validated. No live paths, secrets or original scripts are published here.
 
-[Return to portfolio](../../../README.md)
-
 
 ## Additional evidence (historical, public-safe excerpts)
 
 - [Journal showing graceful save/shutdown; prompt cropped.](evidence/graceful-stop.jpg)
+
+## Next acceptance check (proposed)
+
+Record archive verification and a checksum manifest, restore into a disposable directory, compare restored content and permissions, and verify service recovery before testing retention.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

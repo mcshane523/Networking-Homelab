@@ -27,8 +27,12 @@ This deployment demonstrated provisioning and remote administration, not benchma
 
 ## Selected evidence
 
-Portfolio presentation slide with an embedded original capture of guest integration.
+Original guest-agent status excerpt cropped from the historical presentation to remove lab identifiers.
 
-![04 Guest Integration](evidence/04_Guest_Integration.jpg)
+![Original guest-agent status showing active and running](evidence/04_Guest_Integration.jpg)
 
-[Return to portfolio](../../../README.md)
+## Next acceptance check (proposed)
+
+Verify guest agent state after a planned guest reboot, check SSH host-key verification and document successful restore of a disposable VM before claiming recovery capability.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)

@@ -20,9 +20,13 @@ No external scanner or continuous availability measurement is claimed.
 
 ![04 valheim udp sockets listening](evidence/04_valheim_udp_sockets_listening.png)
 
-[Return to portfolio](../../../README.md)
-
 
 ## Additional evidence (historical, public-safe excerpts)
 
 - [Historical local connectivity test with zero lost packets.](evidence/ping-validation.jpg)
+
+## Next acceptance check (proposed)
+
+Validate the permitted workload from an authorized external client, verify management remains inaccessible through the edge, and document removal of the temporary forwarding rule if no longer needed.
+
+[Project index](../../../docs/project-index.md) · [Portfolio](../../../README.md)
